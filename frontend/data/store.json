@@ -1,0 +1,82 @@
+{
+  "users": {
+    "admin@college.edu": {
+      "name": "Administrator",
+      "email": "admin@college.edu",
+      "role": "admin",
+      "password": "72699eaede714b4545af9178e3930a89$2f1a9405a07dec89872fe77fa81b1fa65fc43c5899d16eb1d565fe4c367d1547",
+      "created": "2026-12-15 15:06"
+    },
+    "roy@college.edu": {
+      "name": "Dr. Roy",
+      "email": "roy@college.edu",
+      "role": "teacher",
+      "password": "fc785ffc1eec32e81d8f7149fd24a6d6$eae15cec77bf6fb104a86550e7ada4c669aa199b5d2361d6dc51de8398f0cdc9",
+      "created": "2026-12-15 15:06"
+    },
+    "arjun@college.edu": {
+      "name": "Arjun Sen",
+      "email": "arjun@college.edu",
+      "role": "student",
+      "password": "84ca6935a39403238700ce492dba56a8$f4ff039fc84ed9546c4e62e676f3deacf21f13a4223520cb409ddc9574967ad1",
+      "created": "2026-12-15 15:06",
+      "dept": "CSE",
+      "year": 3,
+      "sem": 5,
+      "section": "A"
+    }
+  },
+  "classes": [
+    {
+      "id": "c0000001",
+      "teacher": "roy@college.edu",
+      "dept": "CSE",
+      "sem": 5,
+      "section": "A",
+      "subject": "Machine Learning"
+    }
+  ],
+  "documents": [],
+  "quizzes": [
+    {
+      "id": "q0000001",
+      "class_id": "c0000001",
+      "teacher": "roy@college.edu",
+      "title": "Machine Learning Basics",
+      "created": "2026-12-15 15:06",
+      "questions": [
+        {
+          "q": "Which type of learning uses labelled data?",
+          "opts": [
+            "Supervised learning",
+            "Unsupervised learning",
+            "Reinforcement learning",
+            "None of these"
+          ],
+          "ans": 0
+        },
+        {
+          "q": "Which algorithm is commonly used for classification?",
+          "opts": [
+            "Linear regression",
+            "Logistic regression",
+            "K-means",
+            "PCA"
+          ],
+          "ans": 1
+        },
+        {
+          "q": "What does overfitting mean?",
+          "opts": [
+            "Good on training data but poor on new data",
+            "The model is too simple",
+            "The model has no data",
+            "Training is too fast"
+          ],
+          "ans": 0
+        }
+      ]
+    }
+  ],
+  "attempts": []
+}
