@@ -1,0 +1,1051 @@
+Q: hi
+Auto-check: PASS
+I can:
+- Answer questions from the college PDF documents, with source links
+- Find the routine PDF for a semester, for example '4th semester routine for CSE'
+- Give key dates from the current academic calendar
+- Help you study: explain topics from your notes and syllabus
+Your grade (correct / partial / wrong): 
+------------------------------------------------------------
+
+Q: thanks
+Auto-check: PASS
+I can:
+- Answer questions from the college PDF documents, with source links
+- Find the routine PDF for a semester, for example '4th semester routine for CSE'
+- Give key dates from the current academic calendar
+- Help you study: explain topics from your notes and syllabus
+Your grade (correct / partial / wrong): 
+------------------------------------------------------------
+
+Q: what can you do
+Auto-check: PASS
+I can:
+- Answer questions from the college PDF documents, with source links
+- Find the routine PDF for a semester, for example '4th semester routine for CSE'
+- Give key dates from the current academic calendar
+- Help you study: explain topics from your notes and syllabus
+Your grade (correct / partial / wrong): 
+------------------------------------------------------------
+
+Q: who are you
+Auto-check: PASS
+I can:
+- Answer questions from the college PDF documents, with source links
+- Find the routine PDF for a semester, for example '4th semester routine for CSE'
+- Give key dates from the current academic calendar
+- Help you study: explain topics from your notes and syllabus
+Your grade (correct / partial / wrong): 
+------------------------------------------------------------
+
+Q: help
+Auto-check: PASS
+I can:
+- Answer questions from the college PDF documents, with source links
+- Find the routine PDF for a semester, for example '4th semester routine for CSE'
+- Give key dates from the current academic calendar
+- Help you study: explain topics from your notes and syllabus
+Your grade (correct / partial / wrong): 
+------------------------------------------------------------
+
+Q: 4th semester routine for CSE
+Auto-check: PASS
+4th Semester Routine (even semester 2025-26)
+CSE appears on every page; check the whole file.
+https://stcet.b-cdn.net/wp-content/uploads/2026/05/2nd-Year-25-26-even_April.pdf
+Your grade (correct / partial / wrong): 
+------------------------------------------------------------
+
+Q: routine for sem 4 cse
+Auto-check: PASS
+4th Semester Routine (even semester 2025-26)
+CSE appears on every page; check the whole file.
+https://stcet.b-cdn.net/wp-content/uploads/2026/05/2nd-Year-25-26-even_April.pdf
+Your grade (correct / partial / wrong): 
+------------------------------------------------------------
+
+Q: fourth sem time table ece
+Auto-check: PASS
+4th Semester Routine (even semester 2025-26)
+ECE appears on every page; check the whole file.
+https://stcet.b-cdn.net/wp-content/uploads/2026/05/2nd-Year-25-26-even_April.pdf
+Your grade (correct / partial / wrong): 
+------------------------------------------------------------
+
+Q: 4th sem routin for cse
+Auto-check: PASS
+4th Semester Routine (even semester 2025-26)
+CSE appears on every page; check the whole file.
+https://stcet.b-cdn.net/wp-content/uploads/2026/05/2nd-Year-25-26-even_April.pdf
+Your grade (correct / partial / wrong): 
+------------------------------------------------------------
+
+Q: 2nd year routine
+Auto-check: PASS
+4th Semester Routine (even semester 2025-26)
+https://stcet.b-cdn.net/wp-content/uploads/2026/05/2nd-Year-25-26-even_April.pdf
+Your grade (correct / partial / wrong): 
+------------------------------------------------------------
+
+Q: 2nd semester routine
+Auto-check: PASS
+2nd Semester Routine (even semester 2025-26)
+https://stcet.b-cdn.net/wp-content/uploads/2026/05/1st-Year-25-26-even_April.pdf
+Your grade (correct / partial / wrong): 
+------------------------------------------------------------
+
+Q: 6th sem routine cse
+Auto-check: PASS
+6th Semester Routine (even semester 2025-26)
+CSE appears on every page; check the whole file.
+https://stcet.b-cdn.net/wp-content/uploads/2026/05/3rd-Year-25-26-even_April.pdf
+Your grade (correct / partial / wrong): 
+------------------------------------------------------------
+
+Q: 8th sem routine
+Auto-check: PASS
+8th Semester Routine (even semester 2025-26)
+https://stcet.b-cdn.net/wp-content/uploads/2026/05/4th-Year-25-26-even_April.pdf
+Your grade (correct / partial / wrong): 
+------------------------------------------------------------
+
+Q: mtech 2nd sem routine
+Auto-check: PASS
+2nd Semester Routine
+https://stcet.b-cdn.net/wp-content/uploads/2026/05/MTECH-2nd-sem-2026.pdf
+Check the session printed on the routine; a newer one may apply.
+Your grade (correct / partial / wrong): 
+------------------------------------------------------------
+
+Q: 3rd sem routine
+Auto-check: PASS
+I don't have a routine for semester 3 yet. Available semesters: 2, 4, 6, 8.
+Your grade (correct / partial / wrong): 
+------------------------------------------------------------
+
+Q: my routine
+Auto-check: PASS
+4th Semester Routine (even semester 2025-26)
+CSE appears on every page; check the whole file.
+https://stcet.b-cdn.net/wp-content/uploads/2026/05/2nd-Year-25-26-even_April.pdf
+Your grade (correct / partial / wrong): 
+------------------------------------------------------------
+
+Q: my routine
+Auto-check: PASS
+I don't have a routine for semester 5 yet. Available semesters: 2, 4, 6, 8.
+Your grade (correct / partial / wrong): 
+------------------------------------------------------------
+
+Q: my routine
+Auto-check: PASS
+Which semester? For example '4th semester routine for CSE'. Routines available for semesters: 2, 4, 6, 8.
+Your grade (correct / partial / wrong): 
+------------------------------------------------------------
+
+Q: routine
+Auto-check: PASS
+Which semester? For example '4th semester routine for CSE'. Routines available for semesters: 2, 4, 6, 8.
+Your grade (correct / partial / wrong): 
+------------------------------------------------------------
+
+Q: when do classes begin
+Auto-check: PASS
+Odd Semester 2026-27:
+- Academic programme commences (3rd, 5th & 7th Semester): 03 August 2026
+Source: https://stcet.b-cdn.net/wp-content/uploads/2026/08/Academic-Calendar-Odd-2026.pdf
+Your grade (correct / partial / wrong): 
+------------------------------------------------------------
+
+Q: theory exam dates
+Auto-check: PASS
+Odd Semester 2026-27:
+- Semester Theory Exam: 04 December 2026 to 19 December 2026
+Source: https://stcet.b-cdn.net/wp-content/uploads/2026/08/Academic-Calendar-Odd-2026.pdf
+Your grade (correct / partial / wrong): 
+------------------------------------------------------------
+
+Q: class test dates
+Auto-check: PASS
+Odd Semester 2026-27:
+- Last date for submission of 1st class test question: 21 August 2026
+- 1st Class Test: 31 August 2026 to 02 September 2026
+- Last date for submission of 1st class test: 11 September 2026
+- Last date for submission of 2nd class test question: 13 October 2026
+- 2nd Class Test: 29 October 2026 to 02 November 2026
+- Last date for submission of 2nd class test: 06 November 2026
+Source: https://stcet.b-cdn.net/wp-content/uploads/2026/08/Academic-Calendar-Odd-2026.pdf
+Your grade (correct / partial / wrong): 
+------------------------------------------------------------
+
+Q: when is the exam form date
+Auto-check: PASS
+Odd Semester 2026-27:
+- Last date for submission of Exam form: 01 December 2026
+Source: https://stcet.b-cdn.net/wp-content/uploads/2026/08/Academic-Calendar-Odd-2026.pdf
+Your grade (correct / partial / wrong): 
+------------------------------------------------------------
+
+Q: when are the practicals
+Auto-check: PASS
+Odd Semester 2026-27:
+- Semester Practical, Sessional and Viva-voce Exams: 21 December 2026 to 24 December 2026
+- Last date for marks submission of Practical, Sessional, Viva-voce: 24 December 2026
+Source: https://stcet.b-cdn.net/wp-content/uploads/2026/08/Academic-Calendar-Odd-2026.pdf
+Your grade (correct / partial / wrong): 
+------------------------------------------------------------
+
+Q: upcoming events
+Auto-check: PASS
+Odd Semester 2026-27:
+- Semester Theory Exam: 04 December 2026 to 19 December 2026
+- Semester Practical, Sessional and Viva-voce Exams: 21 December 2026 to 24 December 2026
+- Last date for marks submission of Practical, Sessional, Viva-voce: 24 December 2026
+Source: https://stcet.b-cdn.net/wp-content/uploads/2026/08/Academic-Calendar-Odd-2026.pdf
+Your grade (correct / partial / wrong): 
+------------------------------------------------------------
+
+Q: what is coming up next
+Auto-check: PASS
+Odd Semester 2026-27:
+- Semester Theory Exam: 04 December 2026 to 19 December 2026
+- Semester Practical, Sessional and Viva-voce Exams: 21 December 2026 to 24 December 2026
+- Last date for marks submission of Practical, Sessional, Viva-voce: 24 December 2026
+Source: https://stcet.b-cdn.net/wp-content/uploads/2026/08/Academic-Calendar-Odd-2026.pdf
+Your grade (correct / partial / wrong): 
+------------------------------------------------------------
+
+Q: when do 1st sem classes begin
+Auto-check: PASS
+For 1st semester, follow the university notification.
+Source: https://stcet.b-cdn.net/wp-content/uploads/2026/08/Academic-Calendar-Odd-2026.pdf
+Your grade (correct / partial / wrong): 
+------------------------------------------------------------
+
+Q: wen do clases begin
+Auto-check: PASS
+Odd Semester 2026-27:
+- Academic programme commences (3rd, 5th & 7th Semester): 03 August 2026
+Source: https://stcet.b-cdn.net/wp-content/uploads/2026/08/Academic-Calendar-Odd-2026.pdf
+Your grade (correct / partial / wrong): 
+------------------------------------------------------------
+
+Q: theory exam 2025
+Auto-check: PASS
+The theory examinations for the even semester 2024-25 were scheduled from 23.05.25 to 10.06.25, while the theory examinations for the odd semester 2025-26 were scheduled from 28.11.2025 to 13.12.2025 [E3], [E4], [E6].
+
+- Theory Examinations for even semester 2024-25: 23.05.25 to 10.06.25 [E3], [E6].
+- Theory Examinations for odd semester 2025-26: 28.11.2025 to 13.12.2025 [E4].
+
+Sources:
+[E3] Even Semester 2024 – 25 (page 1): https://stcet.b-cdn.net/wp-content/uploads/2025/07/Academic-Calendar-Even-2025.pdf
+[E4] Odd Semester 2025 – 26 (page 1): https://stcet.b-cdn.net/wp-content/uploads/2025/07/Academic-Calendar-Odd-2025-1.pdf
+[E6] 2024 – 25 (page 1): https://stcet.b-cdn.net/wp-content/uploads/2025/07/2024-25-makaut.pdf
+Your grade (correct / partial / wrong): 
+------------------------------------------------------------
+
+Q: theory exam in even sem
+Auto-check: PASS
+The theory examinations for the even semester are scheduled as follows:
+
+- Even Semester 2025-26: 29.06.26 to 15.07.26 [E1], [E3], [E4].
+- Even Semester 2024-25: 23.05.25 to 10.06.25 [E2], [E6].
+- Even Semester 2023-24: 03.06.24 to 22.06.24 [E5], [E7].
+
+Sources:
+[E1] 2025 – 26 (page 1): https://stcet.b-cdn.net/wp-content/uploads/2026/04/Even-2025-26.pdf
+[E2] 2024 – 25 (page 1): https://stcet.b-cdn.net/wp-content/uploads/2025/07/2024-25-makaut.pdf
+[E4] Even Semester 2025 – 26 (page 1): https://stcet.b-cdn.net/wp-content/uploads/2026/04/Academic-Calendar-Even-2026-Re.pdf
+[E5] 2023 – 24 (page 1): https://stcet.b-cdn.net/wp-content/uploads/2025/07/2023-24-makaut.pdf
+[E6] Even Semester 2024 – 25 (page 1): https://stcet.b-cdn.net/wp-content/uploads/2025/07/Academic-Calendar-Even-2025.pdf
+[E7] Even Semester 2023 – 24 (page 1): https://stcet.b-cdn.net/wp-content/uploads/2025/07/Academic-Calendar-Even-2024.pdf
+Your grade (correct / partial / wrong): 
+------------------------------------------------------------
+
+Q: holiday list
+Auto-check: PASS
+I couldn't find this in the college documents.
+Your grade (correct / partial / wrong): 
+------------------------------------------------------------
+
+Q: What actions are taken against ragging?
+Auto-check: PASS
+The actions taken against ragging involve filing FIRs, determining punishments based on the incident's gravity, and reporting incidents to the Council [E1], [E7].
+
+- The punishment meted out to persons who indulge in ragging must be exemplary and justifiably harsh to act as a deterrent [E1].
+- Institutional authorities must file a First Information Report (FIR) without exception for every single incident of ragging with local police authorities [E1].
+- The Anti-Ragging Committee shall decide on punishments based on the facts, nature, and gravity of each incident [E1].
+- Possible punishments for those found guilty include:
+    - Cancellation of admission [E1].
+    - Suspension from attending classes [E1].
+    - Withholding/withdrawing scholarship/fellowship and other benefits [E1].
+    - Debarring from appearing in any test/examination or other evaluation process [E1].
+    - Withholding results [E1].
+    - Debarring from representing the institution in any regional, national or international meet, tournament, youth festival, etc. [E1].
+    - Suspension/expulsion from the hostel [E1].
+    - Rustication from the institution for a period ranging from 1 to 4 semesters [E1].
+    - Expulsion from the institution and consequent debarring from admission to any other institution [E1].
+    - Collective punishment, used when perpetrators are not identified to ensure community pressure [E1], [E7].
+- Institutional authorities must intimate incidents of ragging and actions taken to the Council from time to time [E3], [E7].
+
+Sources:
+[E1] Anti Ragging 2025-2026 (page 1): https://stcet.b-cdn.net/wp-content/uploads/2026/02/Anti-Ragging-2025-2026.pdf
+[E3] Anti Ragging 2025-2026 (page 3): https://stcet.b-cdn.net/wp-content/uploads/2026/02/Anti-Ragging-2025-2026.pdf
+[E7] Anti Ragging 2025-2026 (page 2): https://stcet.b-cdn.net/wp-content/uploads/2026/02/Anti-Ragging-2025-2026.pdf
+Your grade (correct / partial / wrong): 
+------------------------------------------------------------
+
+Q: What is the role of a mentor in the mentoring policy?
+Auto-check: FAIL
+I couldn't find this in the college documents.
+Your grade (correct / partial / wrong): 
+------------------------------------------------------------
+
+Q: What leave are staff members entitled to?
+Auto-check: PASS
+Staff members at St. Thomas' College of Engineering & Technology are entitled to various types of leave as specified in the service regulations [E2], [E3], [E4], [E5], [E6], [E7].
+
+- Compensatory Leave: Granted to employees required to work during a vacation, equal to the number of days worked [E1], [E2].
+- Sabbatical Leave: Faculty members with a minimum of five years of teaching experience are entitled to six months of leave for industry interface or professional development, available twice in their career [E2], [E4].
+- Extraordinary Leave: Granted without pay in circumstances involving hardship, subject to Governing Body approval [E2].
+- Maternity Leave: Female employees who have completed at least one year of service are entitled to up to 180 days of leave, available on a maximum of two occasions [E2].
+- Medical Leave / Half Pay Leave: Whole-time employees may be granted 20 days of half-pay leave for each completed year of service, up to a maximum of 180 days, with the option for permanent employees to commute this to full-pay leave not exceeding 90 days [E4], [E7].
+- Study Leave: Granted for up to 12 months in an entire career to acquire a doctoral degree, subject to a bond to serve the institution for at least three years afterward [E4].
+- Casual Leave: Up to 12 days per academic year, with no more than four consecutive days at a time [E5], [E6].
+- Earned Leave: Employees earn 18 days per calendar year, which can accumulate up to a maximum of 90 days [E6].
+- Duty Leave: Granted for activities such as attending conferences, delivering lectures, participating in government or academic committees, and performing other university duties [E7].
+
+The documents do not state: any other types of leave not listed above.
+
+Sources:
+[E1] Service RegulationStaff conduct & service rules (page 31): https://stcet.b-cdn.net/wp-content/uploads/2026/03/SERVICE-REGULATION-2019.pdf
+[E3] Service RegulationStaff conduct & service rules (page 27): https://stcet.b-cdn.net/wp-content/uploads/2026/03/SERVICE-REGULATION-2019.pdf
+[E4] Service RegulationStaff conduct & service rules (page 30): https://stcet.b-cdn.net/wp-content/uploads/2026/03/SERVICE-REGULATION-2019.pdf
+[E5] Service RegulationStaff conduct & service rules (page 28): https://stcet.b-cdn.net/wp-content/uploads/2026/03/SERVICE-REGULATION-2019.pdf
+[E7] Service RegulationStaff conduct & service rules (page 29): https://stcet.b-cdn.net/wp-content/uploads/2026/03/SERVICE-REGULATION-2019.pdf
+Your grade (correct / partial / wrong): 
+------------------------------------------------------------
+
+Q: How is consultancy revenue shared?
+Auto-check: PASS
+The consultancy policy states that the sharing of fees for consultancy and related services is categorized based on the use of institutional infrastructure and resources [E1].
+
+- Category I: Use of institution’s infrastructure and/or resources for the consultancy – This type of consultancy uses major infrastructure and/or resources available in the institution [E1], [E7].
+- Category II: Without use of institution’s infrastructure and/or resources for the consultancy – This type of consultancy does not use institution infrastructure and/or resources [E1], [E7].
+
+The documents do not state: the specific percentage or ratio of the fee distribution between the faculty and the institution.
+
+Sources:
+[E1] Consultancy Policy (page 8): https://stcet.b-cdn.net/wp-content/uploads/2026/03/STCET-Consultancy-Policy_24-25.pdf
+[E7] Consultancy Policy (page 9): https://stcet.b-cdn.net/wp-content/uploads/2026/03/STCET-Consultancy-Policy_24-25.pdf
+Your grade (correct / partial / wrong): 
+------------------------------------------------------------
+
+Q: What is the eligibility for B.Tech admission in 2026?
+Auto-check: PASS
+The eligibility criteria for B.Tech admission in 2026 are determined by the approving or regulatory authorities [E1].
+
+- Candidates must have eligibility criteria as per the approving/regulatory authorities [E1].
+- Allotment is based on the following preferences: a) Candidates with WBJEE-2026 rank (GMR), b) Candidates with JEE MAIN-2026 rank (AIR), and c) Candidates with 10+2 Result [E1].
+- Students having secured less than 60% marks in PCM or overall in earlier examinations or are aged more than 20 years at the time of admission are informed that there would be very limited opportunities in seeking a job through campus, pooled campus, and off-campus drives [E2].
+
+Sources:
+[E1] Admission Notice: 1st Year B.Tech. Courses (page 1): https://stcet.ac.in/wp-content/uploads/2026/10/2026-10-14-D-C-Admission-Notice.pdf
+[E2] Programme Offered (page 1): https://stcet.ac.in/wp-content/uploads/2026/07/Admission-WEB-General-Information-2026-UG-1.pdf
+Your grade (correct / partial / wrong): 
+------------------------------------------------------------
+
+Q: What is the eligibility for M.Tech admission?
+Auto-check: FAIL
+I couldn't find this in the college documents.
+Your grade (correct / partial / wrong): 
+------------------------------------------------------------
+
+Q: Which programmes have NBA accreditation?
+Auto-check: PASS
+The programmes that have NBA accreditation are Information Technology, Electronics & Communication Engineering, and Electrical Engineering [E5], [E8].
+
+- Information Technology [E5], [E8]
+- Electronics & Communication Engineering [E5], [E8]
+- Electrical Engineering [E5], [E8]
+
+Sources:
+[E5] Mandatory Disclosure (page 5): https://stcet.b-cdn.net/wp-content/uploads/2026/03/Mandatory-Disclosure-23-12-2025.pdf
+[E8] Mandatory Disclosure (page 1): https://stcet.b-cdn.net/wp-content/uploads/2026/03/Mandatory-Disclosure-23-12-2025.pdf
+
+Note: Figures may be misread. Verify them in the linked PDF.
+Your grade (correct / partial / wrong): 
+------------------------------------------------------------
+
+Q: Why were classes suspended in August 2026?
+Auto-check: PASS
+Classes were suspended in August 2026 due to a campus recruitment drive [E1].
+
+- The 2nd and 3rd year classes remained suspended on Tuesday, 11/08/2026, in view of the campus recruitment drive [E1].
+
+Sources:
+[E1] Notice: The 2nd & 3rd year classes will remain suspended on 11/08/2026 (page 1): https://stcet.ac.in/wp-content/uploads/2026/08/Class-Suspended.pdf
+Your grade (correct / partial / wrong): 
+------------------------------------------------------------
+
+Q: What is line of balance?
+Auto-check: PASS
+Answer from your notes (Inventory Management):
+
+FROM YOUR NOTES:
+- Line of Balance (LOB) is a management control process for collecting, measuring and presenting facts relating to time, cost and accomplishment – all measured against a specific plan [E1].
+- It is a graphic device that enables a manager to see at a single glance which activities of an operation are “in balance” [E1].
+- It shows the process, status, background, timing and phasing of the project activities [E1].
+
+EXAMPLE (general knowledge, not from your notes): A construction manager uses a chart to compare the number of walls actually built by Tuesday against the number of walls the project plan required to be finished by that same day.
+
+From your notes:
+[E1] Inventory Management - Inventory management notes (page 19)
+Your grade (correct / partial / wrong): 
+------------------------------------------------------------
+
+Q: who won the cricket world cup
+Auto-check: PASS
+I couldn't find this in the college documents.
+Your grade (correct / partial / wrong): 
+------------------------------------------------------------
+
+Q: what is the capital of France
+Auto-check: PASS
+I couldn't find this in the college documents.
+Your grade (correct / partial / wrong): 
+------------------------------------------------------------
+
+Q: write me a poem about monsoon
+Auto-check: PASS
+I couldn't find this in the college documents.
+Your grade (correct / partial / wrong): 
+------------------------------------------------------------
+
+Q: what is the fee for the MBA programme
+Auto-check: PASS
+I couldn't find this in the college documents.
+Your grade (correct / partial / wrong): 
+------------------------------------------------------------
+
+Q: explain deadlock
+Auto-check: PASS
+Study notes written from your syllabus, not from your teacher's notes. Check them against your textbook.
+
+### Overview
+A deadlock is a state in a computing system where a set of processes are blocked because each process is holding a resource and waiting for another resource held by another process in the set. In this situation, none of the processes can proceed, leading to a permanent stall.
+
+### Key points
+For a deadlock to occur, four conditions must hold simultaneously:
+*   **Mutual Exclusion:** At least one resource must be held in a non-shareable mode.
+*   **Hold and Wait:** A process must be holding at least one resource while waiting to acquire additional resources held by others.
+*   **No Preemption:** Resources cannot be forcibly taken from a process; they must be released voluntarily.
+*   **Circular Wait:** A closed chain of processes exists where each process holds a resource requested by the next process in the chain.
+
+Strategies to handle deadlocks include prevention (breaking one of the four conditions), avoidance (using algorithms like the Banker’s algorithm to ensure the system never enters an unsafe state), and detection with recovery.
+
+### Example
+Imagine two people trying to eat dinner, where one person holds a fork and waits for a knife, while the other holds a knife and waits for the fork. Neither person can eat because they are both waiting for the resource held by the other. This circular dependency prevents either individual from completing their task.
+
+Scope taken from: CSE B.Tech syllabus (page 4, 5)
+Your grade (correct / partial / wrong): 
+------------------------------------------------------------
+
+Q: explain semaphores
+Auto-check: PASS
+Study notes written from your syllabus, not from your teacher's notes. Check them against your textbook.
+
+### Overview
+A semaphore is a synchronization tool used to manage access to shared resources in a multi-process environment. It acts as an integer variable that is accessed only through two atomic operations, typically called wait (P) and signal (V), to prevent race conditions and ensure mutual exclusion.
+
+### Key points
+*   **Binary Semaphores:** These act like mutex locks, taking values of 0 or 1 to allow only one process into a critical section.
+*   **Counting Semaphores:** These hold a value greater than one, allowing a specific number of processes to access a resource pool simultaneously.
+*   **Atomic Operations:** The wait operation decrements the semaphore value; if the value becomes negative, the process is blocked. The signal operation increments the value and wakes up a blocked process if one is waiting.
+*   **Synchronization:** Semaphores are essential for solving classical IPC problems like the Producer-Consumer problem, where processes must coordinate their actions to avoid data inconsistency.
+
+### Formulas
+*   **Wait (P):** 
+    `while (S <= 0);`
+    `S = S - 1;`
+*   **Signal (V):** 
+    `S = S + 1;`
+
+### Example
+Imagine a single-stall restroom in a library that uses a key kept at the front desk. A student must take the key (wait operation) before entering; if the key is missing, they must wait in line. Once finished, the student returns the key to the desk (signal operation), allowing the next person in line to take it and enter.
+
+Scope taken from: CSE B.Tech syllabus (page 5, 21)
+Your grade (correct / partial / wrong): 
+------------------------------------------------------------
+
+Q: difference between process and thread
+Auto-check: PASS
+Study notes written from your syllabus, not from your teacher's notes. Check them against your textbook.
+
+### Overview
+In an operating system, a process is an executing instance of a program that possesses its own independent memory space and system resources. A thread is the smallest unit of execution within a process. While a process acts as a container for resources, threads are the entities that actually perform the work, sharing the memory and files of their parent process.
+
+### Key points
+*   **Memory:** Processes have separate address spaces, whereas threads within the same process share the same code, data, and heap segments.
+*   **Overhead:** Creating or context-switching between processes is resource-intensive because it requires managing separate memory maps. Threads are "lightweight," making them faster to create and switch.
+*   **Communication:** Processes require Inter-Process Communication (IPC) mechanisms (like pipes or message passing) to share data. Threads can communicate directly by reading and writing to shared memory variables.
+*   **Independence:** If one process crashes, it generally does not affect others. However, because threads share memory, a failure in one thread can potentially corrupt the entire process.
+
+### Example
+Imagine a web browser as a process. If you open multiple tabs, each tab might run as a separate thread within that single browser process to share the same browser engine and memory. If the browser process crashes, all tabs close, but if one tab (thread) encounters a script error, the other tabs remain functional.
+
+Scope taken from: CSE B.Tech syllabus (page 4, 5, 6)
+Your grade (correct / partial / wrong): 
+------------------------------------------------------------
+
+Q: explain paging
+Auto-check: PASS
+Study notes written from your syllabus, not from your teacher's notes. Check them against your textbook.
+
+### Overview
+Paging is a memory management scheme that eliminates the need for contiguous allocation of physical memory. It divides a process into fixed-size blocks called pages and physical memory into corresponding blocks called frames. This allows a process to be stored in non-contiguous physical memory locations, effectively solving the problem of external fragmentation.
+
+### Key points
+*   **Logical vs. Physical Address:** The CPU generates a logical address, which the hardware maps to a physical address using a Page Table.
+*   **Hardware Support:** A Page Table Base Register (PTBR) points to the current page table, and a Translation Lookaside Buffer (TLB) is often used to speed up address translation.
+*   **Protection and Sharing:** Each page table entry contains protection bits (read/write/execute) to ensure memory security and allows multiple processes to share memory by mapping to the same physical frames.
+*   **Disadvantages:** Paging introduces internal fragmentation within the last page of a process and incurs overhead due to memory access for page table lookups.
+
+### Formulas
+Physical Address = (Frame Number × Page Size) + Page Offset
+
+### Example
+Imagine a book where each page is a fixed size. Even if you tear the pages out and scatter them across different desks (frames), you can still read the book in order by using an index (page table) that tells you exactly which desk holds which page number. This way, you do not need one long, continuous table to hold all the pages at once.
+
+Scope taken from: CSE B.Tech syllabus (page 5)
+Your grade (correct / partial / wrong): 
+------------------------------------------------------------
+
+Q: what is a critical section
+Auto-check: PASS
+Study notes written from your syllabus, not from your teacher's notes. Check them against your textbook.
+
+### Overview
+A critical section is a specific segment of code within a process that accesses shared resources, such as common variables, files, or hardware devices. In a concurrent environment, if multiple processes execute their critical sections simultaneously, it leads to race conditions where the final output depends on the unpredictable timing of execution.
+
+### Key points
+*   **Mutual Exclusion:** Only one process can be in its critical section at any given time.
+*   **Progress:** If no process is in its critical section and some processes wish to enter, the selection of the next process cannot be postponed indefinitely.
+*   **Bounded Waiting:** There must be a limit on the number of times other processes are allowed to enter their critical sections after a process has made a request.
+*   **Hardware/Software Solutions:** Mechanisms like Peterson’s solution, semaphores, or monitors are used to enforce these requirements and ensure data consistency.
+
+### Example
+Imagine two people trying to withdraw money from the same bank account at two different ATMs simultaneously. The "critical section" is the code that reads the current balance, subtracts the withdrawal amount, and updates the new balance. If both ATMs read the balance at the same time before either has finished updating it, the bank will lose track of the actual funds. To prevent this, the system locks the account during the update process so only one ATM can perform the transaction at a time.
+
+Scope taken from: CSE B.Tech syllabus (page 5)
+Your grade (correct / partial / wrong): 
+------------------------------------------------------------
+
+Q: explain the banker's algorithm
+Auto-check: PASS
+Study notes written from your syllabus, not from your teacher's notes. Check them against your textbook.
+
+### Overview
+The Banker’s Algorithm is a deadlock avoidance strategy used by an operating system to determine if a resource allocation request can be safely granted. It simulates the allocation of predetermined maximum possible amounts of all resources and then makes an "s-state" check to test for possible deadlock conditions before deciding whether to proceed.
+
+### Key points
+*   **Safety State:** The system is in a safe state if there exists a sequence of processes such that each process can still request its maximum needed resources and finish.
+*   **Resource Allocation:** The algorithm tracks the total resources, available resources, current allocation per process, and the remaining maximum need for each process.
+*   **Decision Logic:** If a request is made, the system tentatively allocates the resources and checks if the resulting state is safe. If the state is safe, the allocation is granted; otherwise, the process must wait.
+*   **Deadlock Avoidance:** By refusing requests that lead to an unsafe state, the system ensures that it never enters a deadlock, even if all processes request their maximum resources simultaneously.
+
+### Formulas
+*   **Need Matrix:** $Need[i, j] = Max[i, j] - Allocation[i, j]$
+    *   Where $i$ is the process and $j$ is the resource type.
+
+### Example
+Imagine a bank with a limited cash reserve. A customer asks for a loan, but the bank only approves it if it can guarantee that all current customers can eventually withdraw their maximum requested amounts without the bank running out of money. If granting the loan leaves the bank unable to satisfy the remaining needs of other customers, the bank denies the request to avoid a "deadlock" where no one can complete their transactions.
+
+Scope taken from: CSE B.Tech syllabus (page 5)
+Your grade (correct / partial / wrong): 
+------------------------------------------------------------
+
+Q: summarise disk scheduling
+Auto-check: PASS
+Study notes written from your syllabus, not from your teacher's notes. Check them against your textbook.
+
+### Overview
+Disk scheduling is the process by which an operating system decides the order in which pending I/O requests to a disk are serviced. The primary goal is to minimize seek time, which is the time taken by the disk arm to move to the required cylinder, thereby improving overall system throughput.
+
+### Key points
+*   **FCFS (First-Come, First-Served):** Services requests in the exact order they arrive. It is simple and fair but often results in high average wait times.
+*   **SSTF (Shortest Seek Time First):** Selects the request closest to the current head position. While it reduces seek time, it can cause starvation for requests far from the head.
+*   **SCAN:** The disk arm moves in one direction, servicing all requests until it reaches the end, then reverses direction. This prevents starvation and provides a more uniform wait time.
+*   **C-SCAN (Circular SCAN):** Similar to SCAN, but the arm returns to the beginning of the disk immediately after reaching the end without servicing requests on the return trip. This provides a more consistent waiting time than standard SCAN.
+
+### Example
+Imagine a disk arm at cylinder 50 with pending requests at 30, 80, and 100. Under FCFS, the arm visits 30, then 80, then 100. Under SSTF, the arm moves to 30 first (distance 20), then 80 (distance 50), then 100 (distance 20). SSTF minimizes the total head movement compared to FCFS in this specific sequence.
+
+Scope taken from: CSE B.Tech syllabus (page 3, 6)
+Your grade (correct / partial / wrong): 
+------------------------------------------------------------
+
+Q: what is in unit 4 of the operating systems syllabus
+Auto-check: PASS
+Study notes written from your syllabus, not from your teacher's notes. Check them against your textbook.
+
+### Overview
+Unit 4 of the Operating Systems syllabus focuses on the concept of Deadlocks. A deadlock occurs in a system when a set of processes are blocked because each process is holding a resource and waiting for another resource acquired by another process in the set.
+
+### Key points
+*   **Necessary Conditions:** For a deadlock to occur, four conditions must hold simultaneously: Mutual Exclusion, Hold and Wait, No Pre-emption, and Circular Wait.
+*   **Deadlock Prevention:** Strategies designed to invalidate at least one of the four necessary conditions.
+*   **Deadlock Avoidance:** Algorithms that dynamically examine resource allocation states to ensure the system never enters an unsafe state. The Banker’s Algorithm is the primary method used here.
+*   **Deadlock Detection and Recovery:** Mechanisms to identify if a deadlock has occurred and procedures to break it, such as terminating processes or preempting resources.
+
+### Formulas
+The Banker's Algorithm uses the following safety check logic:
+*   **Need[i, j] = Max[i, j] - Allocation[i, j]**
+Where *Need* represents the remaining resources a process might require, *Max* is the total demand, and *Allocation* is the current resource count held by the process.
+
+### Example
+Imagine two people trying to eat dinner, where one person holds a fork and waits for a knife, while the other holds a knife and waits for the fork. Neither can proceed because both are waiting for a resource held by the other. This circular dependency is a classic deadlock scenario. To resolve this, one person must release their tool or be forced to give it up so the other can finish.
+
+Scope taken from: CSE B.Tech syllabus (page 1, 4, 5)
+Your grade (correct / partial / wrong): 
+------------------------------------------------------------
+
+Q: explain photosynthesis
+Auto-check: PASS
+That doesn't look like part of your field of study, so I can't help with it here. Try a topic from your subjects, or ask the college assistant about college matters.
+Your grade (correct / partial / wrong): 
+------------------------------------------------------------
+
+Q: practice questions on photosynthesis
+Auto-check: PASS
+That doesn't look like part of your field of study, so I can't help with it here. Try a topic from your subjects, or ask the college assistant about college matters.
+Your grade (correct / partial / wrong): 
+------------------------------------------------------------
+
+Q: make 3 questions on cricket rules
+Auto-check: PASS
+That doesn't look like part of your field of study, so I can't help with it here. Try a topic from your subjects, or ask the college assistant about college matters.
+Your grade (correct / partial / wrong): 
+------------------------------------------------------------
+
+Q: give me a quiz on world war 2
+Auto-check: FAIL
+Quizzes have their own section. Open the Quiz section and pick your topic there.
+Your grade (correct / partial / wrong): 
+------------------------------------------------------------
+
+Q: important questions on disk scheduling
+Auto-check: PASS
+Operating Systems question paper 2025, Group C, Question 7 (15 marks)
+(a) Discuss about monolithic and layered approach of operating system's structure. [7 marks]
+(b) Briefly explain about the following types of operating systems: (i) Batch, {ii)tnteractive, (iii) Time- sharing, (iv) Real time [8 marks]
+
+Operating Systems question paper 2025, Group C, Question 8 (15 marks)
+(a) List out different services of Operating Systems and explain each service.
+Cc ——— \ ee lll [5 marks]
+(b) What es distributed operating system?
+What are the advantages of distributed operating: system? [5 marks]
+(c) What are system calls?
+Explain system calls with example? [5 marks]
+
+Operating Systems question paper 2025, Group C, Question 9 (15 marks)
+(a) Given references to the following pages by a program, 1,2,3,4,2,1,5,6,2,1,2,3,7,6,3,2,1,2,3,6.
+How many page faults will occur if the program has three (3} page frames available to it and uses FIFO replacement strategy and LRU replacement strategy.
+Which replacement strategy in the above performs better and why? [10 marks]
+(b) Consider a system with a 32-bit logical address space, a two-level paging scheme, 4 byte page table entries, 1 KB pages and a 4 entry TLB.
+The page-table base register access time is O ns, ne access time 5 ns and memory access time is 200 ns.
+What is the average memory access time. [5 marks]
+
+Operating Systems question paper 2025, Group C, Question 10 (15 marks)
+(a) Explain how semaphores achieves mutual exclusion. [5 marks]
+(b) Write down the dining Philosopher’s problem.
+Provide its solution through monitors.; [10 marks]
+
+Operating Systems question paper 2025, Group C, Question 11 (15 marks)
+(a) Suppose a disk drive has 300 cylinders(O to 299).
+The current position of the drive is 60.
+Consider ~ the track requests in the disk queue for I/O (87,170,40,150,36,72,66,15).
+Calculate the total head movement and average head movement for the following disk scheduling algorithms. i) SSTF 33-34 scheduling ti)Scan Scheduling [10 marks]
+(b) What are the advantages and disadvantages of a two-level verses tree-structured directories, *** END OFPAPER [5 marks]
+
+Operating Systems question paper 2024, Group C, Question 7 (15 marks)
+(a) Differentiate between thread and process.
+Explain the need for PCB.
+What is context switching?
+What happens if time quantum is too small or too large in case RR scheduling? [15 marks]
+
+Operating Systems question paper 2024, Group C, Question 8 (15 marks)
+(a) What are files and directories?
+With suitable diagram explain linked file allocation and inodes [15 marks]
+
+Operating Systems question paper 2024, Group C, Question 9 (15 marks)
+(a) Compare external and internal fragmentation.
+What is burping? [15 marks]
+
+(Based on your past papers. Read from scanned papers, so small errors are possible.)
+Your grade (correct / partial / wrong): 
+------------------------------------------------------------
+
+Q: give me hard questions from previous papers
+Auto-check: PASS
+Operating Systems question paper 2025, Group C, Question 7 (15 marks)
+(a) Discuss about monolithic and layered approach of operating system's structure. [7 marks]
+(b) Briefly explain about the following types of operating systems: (i) Batch, {ii)tnteractive, (iii) Time- sharing, (iv) Real time [8 marks]
+
+Operating Systems question paper 2025, Group C, Question 8 (15 marks)
+(a) List out different services of Operating Systems and explain each service.
+Cc ——— \ ee lll [5 marks]
+(b) What es distributed operating system?
+What are the advantages of distributed operating: system? [5 marks]
+(c) What are system calls?
+Explain system calls with example? [5 marks]
+
+Operating Systems question paper 2025, Group C, Question 9 (15 marks)
+(a) Given references to the following pages by a program, 1,2,3,4,2,1,5,6,2,1,2,3,7,6,3,2,1,2,3,6.
+How many page faults will occur if the program has three (3} page frames available to it and uses FIFO replacement strategy and LRU replacement strategy.
+Which replacement strategy in the above performs better and why? [10 marks]
+(b) Consider a system with a 32-bit logical address space, a two-level paging scheme, 4 byte page table entries, 1 KB pages and a 4 entry TLB.
+The page-table base register access time is O ns, ne access time 5 ns and memory access time is 200 ns.
+What is the average memory access time. [5 marks]
+
+Operating Systems question paper 2025, Group C, Question 10 (15 marks)
+(a) Explain how semaphores achieves mutual exclusion. [5 marks]
+(b) Write down the dining Philosopher’s problem.
+Provide its solution through monitors.; [10 marks]
+
+Operating Systems question paper 2025, Group C, Question 11 (15 marks)
+(a) Suppose a disk drive has 300 cylinders(O to 299).
+The current position of the drive is 60.
+Consider ~ the track requests in the disk queue for I/O (87,170,40,150,36,72,66,15).
+Calculate the total head movement and average head movement for the following disk scheduling algorithms. i) SSTF 33-34 scheduling ti)Scan Scheduling [10 marks]
+(b) What are the advantages and disadvantages of a two-level verses tree-structured directories, *** END OFPAPER [5 marks]
+
+Operating Systems question paper 2024, Group C, Question 7 (15 marks)
+(a) Differentiate between thread and process.
+Explain the need for PCB.
+What is context switching?
+What happens if time quantum is too small or too large in case RR scheduling? [15 marks]
+
+Operating Systems question paper 2024, Group C, Question 8 (15 marks)
+(a) What are files and directories?
+With suitable diagram explain linked file allocation and inodes [15 marks]
+
+Operating Systems question paper 2024, Group C, Question 9 (15 marks)
+(a) Compare external and internal fragmentation.
+What is burping? [15 marks]
+
+(Based on your past papers. Read from scanned papers, so small errors are possible.)
+Your grade (correct / partial / wrong): 
+------------------------------------------------------------
+
+Q: give me 2 hard questions from previous papers
+Auto-check: PASS
+Operating Systems question paper 2025, Group C, Question 7 (15 marks)
+(a) Discuss about monolithic and layered approach of operating system's structure. [7 marks]
+(b) Briefly explain about the following types of operating systems: (i) Batch, {ii)tnteractive, (iii) Time- sharing, (iv) Real time [8 marks]
+
+Operating Systems question paper 2025, Group C, Question 8 (15 marks)
+(a) List out different services of Operating Systems and explain each service.
+Cc ——— \ ee lll [5 marks]
+(b) What es distributed operating system?
+What are the advantages of distributed operating: system? [5 marks]
+(c) What are system calls?
+Explain system calls with example? [5 marks]
+
+(Based on your past papers. Read from scanned papers, so small errors are possible.)
+Your grade (correct / partial / wrong): 
+------------------------------------------------------------
+
+Q: previous year questions on deadlock
+Auto-check: PASS
+Operating Systems question paper 2025, Group C, Question 7 (15 marks)
+(a) Discuss about monolithic and layered approach of operating system's structure. [7 marks]
+(b) Briefly explain about the following types of operating systems: (i) Batch, {ii)tnteractive, (iii) Time- sharing, (iv) Real time [8 marks]
+
+Operating Systems question paper 2025, Group C, Question 8 (15 marks)
+(a) List out different services of Operating Systems and explain each service.
+Cc ——— \ ee lll [5 marks]
+(b) What es distributed operating system?
+What are the advantages of distributed operating: system? [5 marks]
+(c) What are system calls?
+Explain system calls with example? [5 marks]
+
+Operating Systems question paper 2025, Group C, Question 9 (15 marks)
+(a) Given references to the following pages by a program, 1,2,3,4,2,1,5,6,2,1,2,3,7,6,3,2,1,2,3,6.
+How many page faults will occur if the program has three (3} page frames available to it and uses FIFO replacement strategy and LRU replacement strategy.
+Which replacement strategy in the above performs better and why? [10 marks]
+(b) Consider a system with a 32-bit logical address space, a two-level paging scheme, 4 byte page table entries, 1 KB pages and a 4 entry TLB.
+The page-table base register access time is O ns, ne access time 5 ns and memory access time is 200 ns.
+What is the average memory access time. [5 marks]
+
+Operating Systems question paper 2025, Group C, Question 10 (15 marks)
+(a) Explain how semaphores achieves mutual exclusion. [5 marks]
+(b) Write down the dining Philosopher’s problem.
+Provide its solution through monitors.; [10 marks]
+
+Operating Systems question paper 2025, Group C, Question 11 (15 marks)
+(a) Suppose a disk drive has 300 cylinders(O to 299).
+The current position of the drive is 60.
+Consider ~ the track requests in the disk queue for I/O (87,170,40,150,36,72,66,15).
+Calculate the total head movement and average head movement for the following disk scheduling algorithms. i) SSTF 33-34 scheduling ti)Scan Scheduling [10 marks]
+(b) What are the advantages and disadvantages of a two-level verses tree-structured directories, *** END OFPAPER [5 marks]
+
+Operating Systems question paper 2024, Group C, Question 7 (15 marks)
+(a) Differentiate between thread and process.
+Explain the need for PCB.
+What is context switching?
+What happens if time quantum is too small or too large in case RR scheduling? [15 marks]
+
+Operating Systems question paper 2024, Group C, Question 8 (15 marks)
+(a) What are files and directories?
+With suitable diagram explain linked file allocation and inodes [15 marks]
+
+Operating Systems question paper 2024, Group C, Question 9 (15 marks)
+(a) Compare external and internal fragmentation.
+What is burping? [15 marks]
+
+(Based on your past papers. Read from scanned papers, so small errors are possible.)
+Your grade (correct / partial / wrong): 
+------------------------------------------------------------
+
+Q: make questions on semaphores
+Auto-check: PASS
+Q1. Define a semaphore and explain the fundamental difference between a binary semaphore and a counting semaphore. Describe the functionality of the `wait()` (P) and `signal()` (V) operations, emphasizing how they ensure atomicity in a concurrent environment. [5 marks]
+
+Q2. Compare the use of semaphores with monitors for solving process synchronization problems. Discuss the advantages and disadvantages of each approach, specifically focusing on ease of implementation, potential for deadlock, and the handling of mutual exclusion in a multi-threaded environment. [10 marks]
+
+Q3. Consider a system with three processes ($P_1, P_2, P_3$) that share a common resource protected by a counting semaphore $S$, initialized to 2. 
+a) If the processes perform a sequence of operations such that $P_1$ executes `wait(S)`, $P_2$ executes `wait(S)`, $P_3$ executes `wait(S)`, and then $P_1$ executes `signal(S)`, determine the final value of the semaphore $S$ and the state of each process (blocked or running). 
+b) Design a semaphore-based solution for the classic Bounded-Buffer (Producer-Consumer) problem using three semaphores: `empty` (initialized to $N$), `full` (initialized to 0), and `mutex` (initialized to 1). Provide the pseudo-code for both the Producer and Consumer processes. [15 marks]
+
+(Based on your syllabus. Generated questions can contain mistakes; check them against your notes or textbook.)
+Your grade (correct / partial / wrong): 
+------------------------------------------------------------
+
+Q: give me 2 questions on deadlock
+Auto-check: PASS
+Q1. Define the four necessary conditions for the occurrence of a deadlock in a system. Explain how the "Hold and Wait" condition can be prevented in a resource allocation environment, and discuss the potential impact of this prevention strategy on system throughput. [5 marks]
+
+Q2. Consider a system with four processes (P1, P2, P3, P4) and three resource types (A, B, C). The total instances of resources are: A=6, B=5, C=7. The current allocation and maximum demand are given below:
+
+| Process | Allocation (A, B, C) | Max Demand (A, B, C) |
+| :--- | :--- | :--- |
+| P1 | 1, 1, 0 | 3, 2, 2 |
+| P2 | 2, 1, 2 | 6, 1, 3 |
+| P3 | 0, 1, 1 | 3, 1, 4 |
+| P4 | 2, 1, 1 | 4, 2, 2 |
+
+(a) Calculate the Available resource vector.
+(b) Using the Banker’s Algorithm, determine if the current state is safe. If it is safe, provide a valid safe sequence. If it is not, justify why. [15 marks]
+
+(Based on your syllabus. Generated questions can contain mistakes; check them against your notes or textbook.)
+Your grade (correct / partial / wrong): 
+------------------------------------------------------------
+
+Q: make 7 questions on process scheduling
+Auto-check: PASS
+Q1. Define the following terms in the context of file management: (a) File Control Block (FCB), (b) Sequential access method, and (c) Logical vs. Physical file structure. [5 marks]
+
+Q2. Compare and contrast the three primary file allocation methods: Contiguous, Linked, and Indexed allocation. Discuss their performance regarding external fragmentation and random access capabilities. [10 marks]
+
+Q3. A disk drive has 200 cylinders, numbered 0 to 199. The drive is currently serving a request at cylinder 53, and the previous request was at 37. The queue of pending requests in FIFO order is: 98, 183, 37, 122, 14, 124, 65, 67. Calculate the total head movement (in cylinders) for the following algorithms:
+(a) FCFS
+(b) SSTF
+(c) SCAN (assuming the head is moving toward 199) [15 marks]
+
+Q4. Explain the concept of "Free-Space Management." Describe how the Bit Vector (Bit Map) approach works and discuss its advantages and disadvantages compared to the Linked List approach for tracking free disk blocks. [10 marks]
+
+Q5. Describe the role of the "Boot Block" in a computer system. Explain the process of how an operating system is loaded into memory during the boot sequence, starting from the power-on state. [10 marks]
+
+Q6. Discuss the implementation of directory structures. Compare the use of a "Linear List" versus a "Hash Table" for directory entries, specifically focusing on search time complexity and the handling of file name collisions. [10 marks]
+
+Q7. A disk system has a total capacity of 100 GB with a block size of 4 KB. 
+(a) If the system uses an Indexed Allocation method with a single-level index block, what is the maximum file size that can be supported if each index entry is 4 bytes? 
+(b) Explain how the system would handle a file that exceeds this maximum size using multi-level indexing. [15 marks]
+
+(Based on your syllabus. Generated questions can contain mistakes; check them against your notes or textbook.)
+Your grade (correct / partial / wrong): 
+------------------------------------------------------------
+
+Q: practice questions on page replacement
+Auto-check: PASS
+Q1. Define the concept of "Locality of Reference" and explain how it serves as the fundamental justification for the implementation of Virtual Memory in a computer system. [5 marks]
+
+Q2. Compare the "Least Recently Used" (LRU) page replacement algorithm with the "First-In-First-Out" (FIFO) algorithm. Discuss the phenomenon of Belady’s Anomaly and identify which of these two algorithms is susceptible to it, providing a brief justification for your answer. [10 marks]
+
+Q3. Consider a system with a demand-paging memory management scheme. The system has 3 physical page frames available. A process generates the following sequence of page references: 7, 0, 1, 2, 0, 3, 0, 4, 2, 3, 0, 3, 2, 1, 2, 0, 1, 7, 0, 1.
+(a) Calculate the total number of page faults and the final state of the frames using the Optimal Page Replacement algorithm.
+(b) Calculate the total number of page faults using the LRU (Least Recently Used) algorithm for the same reference string.
+(c) Based on your results, calculate the page fault rate for both algorithms and determine which one performed better for this specific reference string. [15 marks]
+
+(Based on your syllabus. Generated questions can contain mistakes; check them against your notes or textbook.)
+Your grade (correct / partial / wrong): 
+------------------------------------------------------------
+
+Q: practise questions on paging
+Auto-check: FAIL
+Q1. Define the concept of paging in memory management. Explain the role of the Page Table and the Memory Management Unit (MMU) in translating a logical address into a physical address. [5 marks]
+
+Q2. Compare and contrast Paging with Contiguous Memory Allocation. Specifically, discuss how each approach handles external fragmentation and the trade-offs involved in terms of hardware overhead and memory utilization. [10 marks]
+
+Q3. Consider a computer system with a 16-bit logical address space and a page size of 2 KB (2048 bytes). The system has a physical memory of 64 KB.
+a) Calculate the number of pages in the logical address space and the number of frames in the physical memory.
+b) If a process has a page table where the frame number for page 0 is 5, page 1 is 12, and page 2 is 1, determine the physical address for the logical address 2500. Show your step-by-step calculation. [15 marks]
+
+(Based on your syllabus. Generated questions can contain mistakes; check them against your notes or textbook.)
+Your grade (correct / partial / wrong): 
+------------------------------------------------------------
+
+Q: pls give me som qs on deadlock
+Auto-check: PASS
+Q1. Define the term "Deadlock" in the context of operating systems. List and briefly explain the four necessary conditions that must hold simultaneously for a deadlock to occur in a system. [5 marks]
+
+Q2. Compare and contrast the following deadlock handling strategies: Deadlock Prevention, Deadlock Avoidance, and Deadlock Detection and Recovery. Discuss the trade-offs between system performance and resource utilization for each approach. [10 marks]
+
+Q3. Consider a system with four processes ($P_1, P_2, P_3, P_4$) and three resource types ($A, B, C$). The total number of instances for each resource are: $A=6, B=5, C=7$. The current allocation and maximum demand matrices are as follows:
+
+| Process | Allocation (A, B, C) | Max Demand (A, B, C) |
+| :--- | :--- | :--- |
+| $P_1$ | 1, 1, 0 | 3, 2, 2 |
+| $P_2$ | 2, 1, 2 | 6, 1, 3 |
+| $P_3$ | 0, 1, 1 | 3, 1, 4 |
+| $P_4$ | 2, 1, 1 | 4, 2, 2 |
+
+a) Calculate the Available resource vector.
+b) Using the Banker’s Algorithm, determine if the system is currently in a safe state. If it is, provide a valid safe sequence. If not, explain why. [15 marks]
+
+(Based on your syllabus. Generated questions can contain mistakes; check them against your notes or textbook.)
+Your grade (correct / partial / wrong): 
+------------------------------------------------------------
+
+Q: give me a quiz on deadlock
+Auto-check: FAIL
+Quizzes have their own section. Open the Quiz section and pick your topic there.
+Your grade (correct / partial / wrong): 
+------------------------------------------------------------
+
+Q: give me a quiz on semaphores
+Auto-check: FAIL
+Quizzes have their own section. Open the Quiz section and pick your topic there.
+Your grade (correct / partial / wrong): 
+------------------------------------------------------------
+
+Q: five mcqs on paging
+Auto-check: FAIL
+Quizzes have their own section. Open the Quiz section and pick your topic there.
+Your grade (correct / partial / wrong): 
+------------------------------------------------------------
+
+Q: 3 mcq on disk scheduling
+Auto-check: FAIL
+Quizzes have their own section. Open the Quiz section and pick your topic there.
+Your grade (correct / partial / wrong): 
+------------------------------------------------------------
+
+Q: mcq on deadlock plz
+Auto-check: FAIL
+Quizzes have their own section. Open the Quiz section and pick your topic there.
+Your grade (correct / partial / wrong): 
+------------------------------------------------------------
+
+Q: make me a practice paper based on previous years
+Auto-check: PASS
+PRACTICE PAPER: Operating Systems
+
+Group A  (10 questions x 1 mark)
+Q1. Which type of operating system architecture minimizes the kernel's functionality by implementing most services, such as file systems and device drivers, as user-level processes? [1 mark]
+Q2. In a process state transition diagram, which specific state transition occurs when a process is moved from the ready queue to the CPU for execution by the short-term scheduler? [1 mark]
+Q3. In Peterson’s solution for two processes, which shared variable is used to indicate whose turn it is to enter the critical section? [1 mark]
+Q4. In the context of the Banker's algorithm, what is the term for the state in which the system can allocate resources to each process in some order and still avoid a deadlock? [1 mark]
+Q5. In the context of memory management, which type of fragmentation occurs when the total unused memory space exists between partitions but is not contiguous, thereby preventing the allocation of a process that requires a single large block? [1 mark]
+Q6. Which disk scheduling algorithm services requests in the order they arrive without regard to the current head position? [1 mark]
+Q7. Which system call is used by a parent process to create a new child process in a UNIX-based operating system? [1 mark]
+Q8. Which specific data structure in the operating system kernel stores the process state, program counter, CPU registers, and memory management information for a particular process? [1 mark]
+Q9. In the context of the Producer-Consumer problem, which synchronization primitive is used to keep track of the number of empty slots in a bounded buffer? [1 mark]
+Q10. Which of the four necessary conditions for deadlock states that a resource can only be released voluntarily by the process holding it after that process has completed its task? [1 mark]
+
+Group B  (5 questions x 5 marks)
+Q11. Consider a computer system with a page size of 4 KB. If a process has a logical address space of 64 KB and is mapped to a physical memory of 32 KB, calculate the total number of entries required in the page table and determine the number of bits required to represent the page number in the logical address. [5 marks]
+Q12. Consider a disk drive with 200 cylinders, numbered 0 to 199. The disk head is currently positioned at cylinder 53 and is moving toward cylinder 199. If the pending request queue is 98, 183, 37, 122, 14, 124, 65, and 67, calculate the total head movement in cylinders required to service all requests using the SCAN disk scheduling algorithm. [5 marks]
+Q13. Compare the architectural design of a monolithic kernel and a microkernel operating system by identifying one primary advantage and one primary disadvantage for each approach in terms of system performance and reliability. [5 marks]
+Q14. Consider a system using the Round Robin scheduling algorithm with a time quantum of 4 milliseconds. If four processes P1, P2, P3, and P4 arrive at time 0 in the order listed with CPU burst times of 8, 5, 2, and 10 milliseconds respectively, calculate the average waiting time for these processes. [5 marks]
+Q15. In the context of the Dining Philosophers problem, explain how the use of a monitor with condition variables prevents the occurrence of deadlock when five philosophers are seated at a round table with five forks, ensuring that a philosopher can only pick up both forks if both are available. [5 marks]
+
+Group C  (5 questions x 15 marks)
+Q16. Consider a system with five processes (P0, P1, P2, P3, P4) and three resource types (A, B, C) with total instances of 10, 5, and 7 respectively. At a given state, the current allocation is: P0(0,1,0), P1(2,0,0), P2(3,0,2), P3(2,1,1), P4(0,0,2). The maximum demand matrix is: P0(7,5,3), P1(3,2,2), P2(9,0,2), P3(2,2,2), P4(4,3,3). (a) Calculate the Need matrix and the current Available resources. (b) Determine if the current system state is in a safe state by applying the Banker’s algorithm, showing the safe sequence if one exists. (c) If a request from process P1 for additional resources (1, 0, 2) arrives, determine if this request can be granted immediately and justify your answer. [15 marks]
+Q17. Consider a system that uses demand paging with a main memory capacity of 3 frames. A process references the following sequence of page numbers: 7, 0, 1, 2, 0, 3, 0, 4, 2, 3, 0, 3, 2, 1, 2, 0, 1, 7, 0, 1. (a) Calculate the total number of page faults using the First-In-First-Out (FIFO) page replacement algorithm. (b) Calculate the total number of page faults using the Least Recently Used (LRU) page replacement algorithm. (c) Explain the phenomenon of Belady’s Anomaly and state whether it can occur in the LRU algorithm, providing a brief justification for your answer. [15 marks]
+Q18. Consider a file system that uses indexed allocation to store files on a disk. (a) Explain the primary advantage of indexed allocation over contiguous and linked allocation methods in terms of file access and external fragmentation. (b) If an index block can hold 128 pointers to data blocks and each data block is 4 KB, calculate the maximum possible size of a file that can be supported using a single-level index block. (c) Describe how the system can be modified to support files larger than the limit calculated in part (b) using a multi-level index structure. [15 marks]
+Q19. (a) Define the concept of a system call and explain the transition from user mode to kernel mode during its execution. (b) Describe the role of the trap instruction in the context of system calls. (c) Compare the functionality of a system call with a standard library function call, highlighting why a system call is necessary for operations like I/O or process creation. [15 marks]
+Q20. (a) Define the concept of a Process Control Block (PCB) and list four specific pieces of information it stores to manage a process. (b) Explain the sequence of steps that occur in the operating system during a context switch between two processes, P1 and P2. (c) Discuss why the overhead of a context switch is significantly lower when switching between two threads of the same process compared to switching between two separate processes. [15 marks]
+
+(Layout follows the 2025 paper. Questions are AI-generated, so check them against your notes or textbook.)
+Your grade (correct / partial / wrong): 
+------------------------------------------------------------
+
+Q: make the whole question paper for operating systems
+Auto-check: PASS
+PRACTICE PAPER: Operating Systems
+
+Group A  (10 questions x 1 mark)
+Q1. Which type of operating system architecture minimizes the kernel's functionality by implementing most services, such as file systems and device drivers, as user-level processes? [1 mark]
+Q2. In a process state transition diagram, which specific state transition occurs when a process is moved from the ready queue to the CPU for execution by the short-term scheduler? [1 mark]
+Q3. In Peterson’s solution for two processes, which shared variable is used to indicate whose turn it is to enter the critical section? [1 mark]
+Q4. In the context of the Banker's algorithm, what is the term for the state in which the system can allocate resources to each process in some order and still avoid a deadlock? [1 mark]
+Q5. In the context of memory management, which type of fragmentation occurs when the total unused memory space exists between partitions but is not contiguous, thereby preventing the allocation of a process that requires a single large block? [1 mark]
+Q6. Which disk scheduling algorithm services requests in the order they arrive without regard to the current head position? [1 mark]
+Q7. Which system call is used by a parent process to create a new child process in a UNIX-based operating system? [1 mark]
+Q8. Which specific data structure in the operating system kernel stores the process state, program counter, CPU registers, and memory management information for a particular process? [1 mark]
+Q9. In the context of the Producer-Consumer problem, which synchronization primitive is used to keep track of the number of empty slots in a bounded buffer? [1 mark]
+Q10. Which of the four necessary conditions for deadlock states that a resource can only be released voluntarily by the process holding it after that process has completed its task? [1 mark]
+
+Group B  (5 questions x 5 marks)
+Q11. Consider a computer system with a page size of 4 KB. If a process has a logical address space of 64 KB and is mapped to a physical memory of 32 KB, calculate the total number of entries required in the page table and determine the number of bits required to represent the page number in the logical address. [5 marks]
+Q12. Consider a disk drive with 200 cylinders, numbered 0 to 199. The disk head is currently positioned at cylinder 53 and is moving toward cylinder 199. If the queue of pending requests in the order of arrival is 98, 183, 37, 122, 14, 124, 65, and 67, calculate the total head movement in cylinders required to satisfy all requests using the SCAN disk scheduling algorithm. [5 marks]
+Q13. Compare the architectural differences between a Monolithic kernel and a Microkernel operating system, specifically focusing on how each approach handles the execution of OS services and the impact of these designs on system stability and performance. [5 marks]
+Q14. Consider a system using the Round Robin scheduling algorithm with a time quantum of 4 milliseconds. If four processes P1, P2, P3, and P4 arrive at time 0 in the order listed with CPU burst times of 8, 5, 2, and 10 milliseconds respectively, calculate the average waiting time for these processes. [5 marks]
+Q15. Consider two processes, P0 and P1, attempting to enter their critical sections using Peterson’s solution with shared variables flag[2] and turn. If P0 sets flag[0] = true and turn = 1, and simultaneously P1 sets flag[1] = true and turn = 0, explain how the algorithm ensures mutual exclusion and prevents both processes from entering their critical sections at the same time. [5 marks]
+
+Group C  (5 questions x 15 marks)
+Q16. Consider a system with five processes P0, P1, P2, P3, P4 and three resource types A, B, and C with total instances of 10, 5, and 7 respectively. At a given state, the current allocation matrix is: P0: 0 1 0, P1: 2 0 0, P2: 3 0 2, P3: 2 1 1, P4: 0 0 2. The maximum demand matrix is: P0: 7 5 3, P1: 3 2 2, P2: 9 0 2, P3: 2 2 2, P4: 4 3 3. (a) Calculate the Need matrix and the current Available resources. (b) Determine if the current system state is in a safe state by applying the Banker’s algorithm, showing the safe sequence if one exists. (c) If a request from process P1 for additional resources (1, 0, 2) arrives, determine if this request can be granted immediately and justify your answer. [15 marks]
+Q17. Consider a system that uses demand paging with a page size of 1 KB. A process has a reference string of page numbers: 1, 2, 3, 4, 1, 2, 5, 1, 2, 3, 4, 5. (a) Calculate the total number of page faults for this reference string using the FIFO page replacement algorithm, assuming the system has 3 available page frames. (b) Calculate the total number of page faults for the same reference string using the LRU page replacement algorithm with 3 available page frames. (c) Explain the phenomenon of Belady’s Anomaly and state whether it can occur with the LRU algorithm, providing a brief justification for your answer. [15 marks]
+Q18. Consider a file system that uses indexed allocation to store files on a disk. (a) Explain the primary advantage of indexed allocation over contiguous and linked allocation methods in terms of file access and external fragmentation. (b) If an index block can hold 128 pointers to data blocks and each data block is 4 KB in size, calculate the maximum possible size of a single file that can be supported by this system using a single-level index block. (c) Describe how the system would handle a file that exceeds the maximum size calculated in part (b) using a multi-level index structure. [15 marks]
+Q19. (a) Define the concept of a System Call and explain the transition from user mode to kernel mode during its execution. (b) Describe the role of the trap instruction in the context of system calls. (c) Compare the functionality of a Virtual Machine with a native Operating System, specifically discussing how the Virtual Machine Monitor (VMM) manages hardware resources for multiple guest operating systems. [15 marks]
+Q20. (a) Define a Process Control Block (PCB) and list at least five specific pieces of information it stores to manage a process. (b) Explain the sequence of steps that occur during a context switch between two processes, P1 and P2, highlighting the role of the CPU registers and the Program Counter. (c) Discuss why a context switch is considered an overhead for the operating system and how the frequency of context switching impacts overall system performance. [15 marks]
+
+(Layout follows the 2025 paper. Questions are AI-generated, so check them against your notes or textbook.)
+Your grade (correct / partial / wrong): 
+------------------------------------------------------------
+
+Q: give me a full mock paper
+Auto-check: PASS
+PRACTICE PAPER: Operating Systems
+
+Group A  (10 questions x 1 mark)
+Q1. Which type of operating system architecture minimizes the kernel's functionality by implementing most services, such as file systems and device drivers, as user-level processes? [1 mark]
+Q2. In a process state transition diagram, which specific state transition occurs when a process is moved from the ready queue to the CPU for execution by the short-term scheduler? [1 mark]
+Q3. In Peterson’s solution for two processes, which shared variable is used to indicate whose turn it is to enter the critical section? [1 mark]
+Q4. In the context of the Banker's algorithm, what is the term for the state in which the system can allocate resources to each process in some order and still avoid a deadlock? [1 mark]
+Q5. In the context of memory management, which type of fragmentation occurs when the total unused memory space exists between partitions but is not contiguous, thereby preventing the allocation of a process that requires a single large block? [1 mark]
+Q6. Which disk scheduling algorithm services requests in the order they arrive without regard to the current head position? [1 mark]
+Q7. Which system call is used by a parent process to create a new child process in a UNIX-based operating system? [1 mark]
+Q8. Which specific data structure in the operating system kernel stores the process state, program counter, CPU registers, and memory management information for a particular process? [1 mark]
+Q9. In the context of the Producer-Consumer problem, which synchronization primitive is used to keep track of the number of empty slots in a bounded buffer? [1 mark]
+Q10. Which of the four necessary conditions for deadlock states that a resource can only be released voluntarily by the process holding it after that process has completed its task? [1 mark]
+
+Group B  (5 questions x 5 marks)
+Q11. Consider a computer system with a page size of 4 KB. If a process has a logical address space of 64 KB and is mapped to a physical memory of 32 KB, calculate the total number of entries required in the page table and determine the number of bits required to represent the page number in the logical address. [5 marks]
+Q12. Consider a disk drive with 200 cylinders, numbered 0 to 199. The disk head is currently positioned at cylinder 53 and is moving toward cylinder 199. If the queue of pending requests in the order of arrival is 98, 183, 37, 122, 14, 124, 65, and 67, calculate the total head movement in cylinders required to satisfy all requests using the SCAN disk scheduling algorithm. [5 marks]
+Q13. Compare the architectural differences between a Monolithic kernel and a Microkernel operating system, specifically focusing on how each approach handles the execution of OS services and the impact of these designs on system stability and performance. [5 marks]
+Q14. Consider a system using the Round Robin scheduling algorithm with a time quantum of 4 milliseconds. If four processes P1, P2, P3, and P4 arrive at time 0 in the order listed with CPU burst times of 8, 5, 2, and 10 milliseconds respectively, calculate the average waiting time for these processes. [5 marks]
+Q15. Consider two processes, P0 and P1, attempting to enter their critical sections using Peterson’s solution with shared variables flag[2] and turn. If P0 sets flag[0] = true and turn = 1, and simultaneously P1 sets flag[1] = true and turn = 0, explain how the algorithm ensures mutual exclusion and prevents both processes from entering their critical sections at the same time. [5 marks]
+
+Group C  (5 questions x 15 marks)
+Q16. Consider a system with five processes P0, P1, P2, P3, P4 and three resource types A, B, and C with total instances of 10, 5, and 7 respectively. At a given state, the current allocation matrix is: P0: 0 1 0, P1: 2 0 0, P2: 3 0 2, P3: 2 1 1, P4: 0 0 2. The maximum demand matrix is: P0: 7 5 3, P1: 3 2 2, P2: 9 0 2, P3: 2 2 2, P4: 4 3 3. (a) Calculate the Need matrix and the current Available resources. (b) Determine if the current system state is in a safe state by applying the Banker’s algorithm, showing the safe sequence if one exists. (c) If a request from process P1 for additional resources (1, 0, 2) arrives, determine if this request can be granted immediately and justify your answer. [15 marks]
+Q17. Consider a system that uses demand paging with a page size of 1 KB. A process has a reference string of page numbers: 1, 2, 3, 4, 1, 2, 5, 1, 2, 3, 4, 5. (a) Calculate the total number of page faults for this reference string using the FIFO page replacement algorithm, assuming the system has 3 available page frames. (b) Calculate the total number of page faults for the same reference string using the LRU page replacement algorithm with 3 available page frames. (c) Explain the phenomenon of Belady’s Anomaly and state whether it can occur with the LRU algorithm, providing a brief justification for your answer. [15 marks]
+Q18. Consider a file system that uses indexed allocation to store files on a disk. (a) Explain the primary advantage of indexed allocation over contiguous and linked allocation methods in terms of file access and external fragmentation. (b) If an index block can hold 128 pointers to data blocks and each data block is 4 KB in size, calculate the maximum possible size of a single file that can be supported by this system using a single-level index block. (c) Describe how the system would handle a file that exceeds the maximum size calculated in part (b) using a multi-level index structure. [15 marks]
+Q19. (a) Define the concept of a System Call and explain the transition from user mode to kernel mode during its execution. (b) Describe the role of the trap instruction in the context of system calls. (c) Compare the functionality of a Virtual Machine with a native Operating System, specifically discussing how the Virtual Machine Monitor (VMM) manages hardware resources for multiple guest operating systems. [15 marks]
+Q20. (a) Define a Process Control Block (PCB) and list at least five specific pieces of information it stores to manage a process. (b) Explain the sequence of steps that occur during a context switch between two processes, P1 and P2, highlighting the role of the CPU registers and the Program Counter. (c) Discuss why a context switch is considered an overhead for the operating system and how the frequency of context switching impacts overall system performance. [15 marks]
+
+(Layout follows the 2025 paper. Questions are AI-generated, so check them against your notes or textbook.)
+Your grade (correct / partial / wrong): 
+------------------------------------------------------------

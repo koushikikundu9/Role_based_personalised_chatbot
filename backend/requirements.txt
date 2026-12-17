@@ -1,0 +1,23 @@
+# --- ingest (crawl, extract, OCR, clean, build the store) ---
+requests
+beautifulsoup4
+pymupdf
+python-docx
+chromadb
+sentence-transformers
+
+# --- retrieval and answering ---
+numpy
+scikit-learn
+transformers
+accelerate
+bitsandbytes>=0.46.1
+
+# --- server ---
+fastapi
+python-multipart
+uvicorn[standard]
+python-dotenv
+
+# --- only if llm.py uses the Gemini or other API instead of the local model ---
+openai
