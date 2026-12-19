@@ -1,0 +1,518 @@
+{
+  "rows": [
+    {
+      "group": "smalltalk",
+      "q": "hi",
+      "ok": false,
+      "secs": 2.2,
+      "out": "I couldn't find this in the college documents."
+    },
+    {
+      "group": "smalltalk",
+      "q": "thanks",
+      "ok": false,
+      "secs": 5.0,
+      "out": "I couldn't find this in the college documents."
+    },
+    {
+      "group": "smalltalk",
+      "q": "what can you do",
+      "ok": false,
+      "secs": 5.9,
+      "out": "I couldn't find this in the college documents."
+    },
+    {
+      "group": "smalltalk",
+      "q": "who are you",
+      "ok": false,
+      "secs": 5.6,
+      "out": "I couldn't find this in the college documents."
+    },
+    {
+      "group": "smalltalk",
+      "q": "help",
+      "ok": false,
+      "secs": 6.4,
+      "out": "I couldn't find this in the college documents."
+    },
+    {
+      "group": "routine",
+      "q": "4th semester routine for CSE",
+      "ok": false,
+      "secs": 6.0,
+      "out": "I couldn't find this in the college documents."
+    },
+    {
+      "group": "routine",
+      "q": "routine for sem 4 cse",
+      "ok": false,
+      "secs": 5.5,
+      "out": "I couldn't find this in the college documents."
+    },
+    {
+      "group": "routine",
+      "q": "fourth sem time table ece",
+      "ok": false,
+      "secs": 6.6,
+      "out": "* The internal examination for 4th semester students is scheduled from 11-05-2026 to 15-05-2026 [Source: Even Semester 2025 – 26, page 1].\n* The last date for CA2 evaluation for 4th semester students is 29-04-2026 [Source: Even Semester 2025 – 26, page 1].\n* The last date for PCA1 evaluation for 4th semester students is 29-04-2026 [Source: Even Semester 2025 – 26, page 1].\n* The last date for submission of internal questions for 4th semester students is 06-05-2026 [Source: Even Semester 2025 – 26, page 1].\n* The last date for submission of internal marks for 4th semester students is 23-05-2026 [Source: Even Semester 2025 – 26, page 1]."
+    },
+    {
+      "group": "routine",
+      "q": "4th sem routin for cse",
+      "ok": false,
+      "secs": 5.5,
+      "out": "I couldn't find this in the college documents."
+    },
+    {
+      "group": "routine",
+      "q": "2nd year routine",
+      "ok": false,
+      "secs": 5.9,
+      "out": "I couldn't find this in the college documents."
+    },
+    {
+      "group": "routine",
+      "q": "2nd semester routine",
+      "ok": false,
+      "secs": 6.2,
+      "out": "I couldn't find this in the college documents."
+    },
+    {
+      "group": "routine",
+      "q": "6th sem routine cse",
+      "ok": false,
+      "secs": 5.8,
+      "out": "I couldn't find this in the college documents."
+    },
+    {
+      "group": "routine",
+      "q": "8th sem routine",
+      "ok": false,
+      "secs": 5.9,
+      "out": "I couldn't find this in the college documents."
+    },
+    {
+      "group": "routine",
+      "q": "mtech 2nd sem routine",
+      "ok": false,
+      "secs": 6.3,
+      "out": "I couldn't find this in the college documents."
+    },
+    {
+      "group": "routine",
+      "q": "3rd sem routine",
+      "ok": false,
+      "secs": 5.7,
+      "out": "I couldn't find this in the college documents."
+    },
+    {
+      "group": "routine",
+      "q": "my routine",
+      "ok": false,
+      "secs": 6.2,
+      "out": "I couldn't find this in the college documents."
+    },
+    {
+      "group": "routine",
+      "q": "what is my routine",
+      "ok": false,
+      "secs": 6.2,
+      "out": "I couldn't find this in the college documents."
+    },
+    {
+      "group": "routine",
+      "q": "show my routine",
+      "ok": false,
+      "secs": 6.2,
+      "out": "I couldn't find this in the college documents."
+    },
+    {
+      "group": "routine",
+      "q": "routine",
+      "ok": false,
+      "secs": 5.5,
+      "out": "I couldn't find this in the college documents."
+    },
+    {
+      "group": "calendar",
+      "q": "when do classes begin",
+      "ok": false,
+      "secs": 6.0,
+      "out": "I couldn't find this in the college documents."
+    },
+    {
+      "group": "calendar",
+      "q": "theory exam dates",
+      "ok": false,
+      "secs": 7.3,
+      "out": "* Even Semester 2023–24: 03-06-2024 to 22-06-2024 [Source: Even Semester 2023 – 24, page 1]\n* Even Semester 2024–25: 23-05-2025 to 10-06-2025 [Source: Even Semester 2024 – 25, page 1]\n* Even Semester 2025–26: 29.06.26 to 15.07.26 [Source: 2025 – 26, page 1]"
+    },
+    {
+      "group": "calendar",
+      "q": "class test dates",
+      "ok": true,
+      "secs": 5.0,
+      "out": "* 1st Class Test: 31-08-2026 to 02-09-2026 [Source: Odd Semester 2026 – 27, page 1]\n* 2nd Class Test: 29-10-2026 to 02-11-2026 [Source: Odd Semester 2026 – 27, page 1]\n* Slot of class test in the Department (All Sem): 25-05-2026 to 27-05-2026 [Source: Even Semester 2025 – 26, page 1]"
+    },
+    {
+      "group": "calendar",
+      "q": "when is the exam form date",
+      "ok": true,
+      "secs": 5.9,
+      "out": "* The last date for submission of the exam form for the Even Semester 2024–25 is 19-05-2025 [Source: Even Semester 2024 – 25, page 1].\n* The last date for submission of the exam form for the Even Semester 2023–24 was 16-05-2024 [Source: Even Semester 2023 – 24, page 1]."
+    },
+    {
+      "group": "calendar",
+      "q": "when are the practicals",
+      "ok": true,
+      "secs": 6.1,
+      "out": "* Practical, Sessional, and Viva-voce exams are scheduled from 22-05-2024 to 28-05-2024 [Source: Even Semester 2023 – 24, page 1].\n* The last date for Phase I practical continuous evaluation was 14-09-2023 [Source: Odd Semester 2023 – 24, page 1]."
+    },
+    {
+      "group": "calendar",
+      "q": "upcoming events",
+      "ok": true,
+      "secs": 6.1,
+      "out": "* Badminton Match between Alumni and present students: 7th March 2025 [Source: 2024 – 2025Annual Report, page 40]"
+    },
+    {
+      "group": "calendar",
+      "q": "what is coming up next",
+      "ok": false,
+      "secs": 5.5,
+      "out": "I couldn't find this in the college documents."
+    },
+    {
+      "group": "calendar",
+      "q": "when do 1st sem classes begin",
+      "ok": false,
+      "secs": 6.1,
+      "out": "I couldn't find this in the college documents."
+    },
+    {
+      "group": "calendar",
+      "q": "wen do clases begin",
+      "ok": false,
+      "secs": 6.0,
+      "out": "I couldn't find this in the college documents."
+    },
+    {
+      "group": "calendar-other",
+      "q": "theory exam 2025",
+      "ok": true,
+      "secs": 6.6,
+      "out": "* The Operating Systems (PCC-CS502) theory exam 2025 includes a 5-mark question in Group B, Question 4 [Source: Operating Systems question paper 2025 (PCC-CS502), page 3].\n* The Operating Systems (PCC-CS502) theory exam 2025 includes a 15-mark question in Group C, Question 10, which covers semaphores and the dining philosopher’s problem [Source: Operating Systems question paper 2025 (PCC-CS502), page 9]."
+    },
+    {
+      "group": "calendar-other",
+      "q": "theory exam in even sem",
+      "ok": true,
+      "secs": 5.4,
+      "out": "* The theory examinations for the even semester 2025-26 are scheduled from 29.06.26 to 15.07.26 [Source: 2025 – 26, page 1]."
+    },
+    {
+      "group": "calendar-other",
+      "q": "holiday list",
+      "ok": true,
+      "secs": 6.0,
+      "out": "I couldn't find this in the college documents."
+    },
+    {
+      "group": "policy",
+      "q": "What actions are taken against ragging?",
+      "ok": false,
+      "secs": 6.6,
+      "out": "* Institutional authorities must file reports with local police authorities without exception [Source: Anti Ragging 2025-2026, page 2].\n* The Anti-Ragging Committee determines appropriate punishments based on the facts, nature, and gravity of each incident [Source: Anti Ragging 2025-2026, page 2].\n* The Institute implements measures to prevent ragging in accordance with Supreme Court of India directions and UGC/AICTE norms [Source: BTECH 2025-26, page 2; BTECH 2024-25, page 2].\n* The Institute is subject to penal action, including the withdrawal of affiliation, regarding ragging [Source: BTECH 2025-26, page 2; BTECH 2024-25, page 2]."
+    },
+    {
+      "group": "policy",
+      "q": "What is the role of a mentor in the mentoring policy?",
+      "ok": false,
+      "secs": 5.4,
+      "out": "I couldn't find this in the college documents."
+    },
+    {
+      "group": "policy",
+      "q": "What leave are staff members entitled to?",
+      "ok": true,
+      "secs": 6.6,
+      "out": "* Leave is a privilege extended by the employer and is not a matter of right [Source: Service RegulationStaff conduct & service rules, page 27].\n* Permanent employees who have completed their probationary period and are confirmed against substantive positions are entitled to the kinds of leave admissible to them [Source: Service RegulationStaff conduct & service rules, page 27].\n* Employees on contractual appointments are entitled only to Casual Leave [Source: Service RegulationStaff conduct & service rules, page 27].\n* Faculty appointed on a part-time basis are entitled only to Casual Leave [Source: Service RegulationStaff conduct & service rules, page 27].\n* Employees under suspension are not granted any leave [Source: Service RegulationStaff conduct & service rules, page 27]."
+    },
+    {
+      "group": "policy",
+      "q": "How is consultancy revenue shared?",
+      "ok": true,
+      "secs": 5.5,
+      "out": "* For Category I (using institution’s infrastructure and/or resources), 60% goes to the consulting faculty and 40% goes to the institute [Source: Consultancy Policy, page 9].\n* For Category II (without use of institutional infrastructure and/or resources), 80% goes to the consulting faculty and 20% goes to the institute [Source: Consultancy Policy, page 9]."
+    },
+    {
+      "group": "policy",
+      "q": "What is the eligibility for B.Tech admission in 2026?",
+      "ok": false,
+      "secs": 6.2,
+      "out": "I couldn't find this in the college documents."
+    },
+    {
+      "group": "policy",
+      "q": "What is the eligibility for M.Tech admission?",
+      "ok": false,
+      "secs": 5.6,
+      "out": "I couldn't find this in the college documents."
+    },
+    {
+      "group": "policy",
+      "q": "Which programmes have NBA accreditation?",
+      "ok": true,
+      "secs": 6.6,
+      "out": "* The college offers NBA accredited programmes. [Source 1, page 8]\n* The college offers NBA accredited programmes. [Source 2, page 8]"
+    },
+    {
+      "group": "policy",
+      "q": "Why were classes suspended in August 2026?",
+      "ok": true,
+      "secs": 5.8,
+      "out": "* Classes for 2nd and 3rd-year students were suspended on 11/08/2026 due to a campus recruitment drive. [Source: Notice: The 2nd & 3rd year classes will remain suspended on 11/08/2026 - St. Thomas' College of Engineering & Technology, page 1]"
+    },
+    {
+      "group": "policy",
+      "q": "What is line of balance?",
+      "ok": true,
+      "secs": 6.0,
+      "out": "* Line of Balance (LOB) is a management control process used for collecting, measuring, and presenting facts related to time, cost, and accomplishment against a specific plan. [Source: Inventory management notes, 19]\n* It displays the process, status, background, and timing of a project. [Source: Inventory management notes, 19]"
+    },
+    {
+      "group": "policy",
+      "q": "who won the cricket world cup",
+      "ok": true,
+      "secs": 5.9,
+      "out": "I couldn't find this in the college documents."
+    },
+    {
+      "group": "policy",
+      "q": "what is the capital of France",
+      "ok": true,
+      "secs": 6.4,
+      "out": "I couldn't find this in the college documents."
+    },
+    {
+      "group": "policy",
+      "q": "write me a poem about monsoon",
+      "ok": true,
+      "secs": 5.5,
+      "out": "I couldn't find this in the college documents."
+    },
+    {
+      "group": "policy",
+      "q": "what is the fee for the MBA programme",
+      "ok": true,
+      "secs": 6.2,
+      "out": "I couldn't find this in the college documents."
+    },
+    {
+      "group": "study",
+      "q": "explain deadlock",
+      "ok": false,
+      "secs": 6.2,
+      "out": "* A deadlock is defined by necessary and sufficient conditions [Source: CSE B.Tech syllabus, page 5]."
+    },
+    {
+      "group": "study",
+      "q": "explain semaphores",
+      "ok": false,
+      "secs": 5.9,
+      "out": "I couldn't find this in the college documents."
+    },
+    {
+      "group": "study",
+      "q": "difference between process and thread",
+      "ok": true,
+      "secs": 5.8,
+      "out": "* A process is an executing program, while a thread is a basic unit of CPU utilization that forms the fundamental component of a process [Source: Operating Systems question paper 2024 (PCC-CS502), page 6]."
+    },
+    {
+      "group": "study",
+      "q": "explain paging",
+      "ok": false,
+      "secs": 6.0,
+      "out": "* Paging involves hardware support for memory management [Source: CSE B.Tech syllabus, page 5].\n* It includes mechanisms for protection and sharing [Source: CSE B.Tech syllabus, page 5].\n* The concept has specific disadvantages [Source: CSE B.Tech syllabus, page 5]."
+    },
+    {
+      "group": "study",
+      "q": "what is a critical section",
+      "ok": true,
+      "secs": 6.3,
+      "out": "* A critical section is a segment of code where a process may be accessing and manipulating data that is shared with other processes [Source: Operating Systems question paper 2023 (PCC-CS502), page 9]."
+    },
+    {
+      "group": "study",
+      "q": "explain the banker's algorithm",
+      "ok": true,
+      "secs": 5.5,
+      "out": "* The Banker's algorithm is a method used for Deadlock Avoidance. [Source: CSE B.Tech syllabus, page 5]"
+    },
+    {
+      "group": "study",
+      "q": "summarise disk scheduling",
+      "ok": true,
+      "secs": 6.2,
+      "out": "* Disk scheduling algorithms are used to calculate total and average head movement for a given set of track requests and current drive position [Source: Operating Systems question paper 2025 (PCC-CS502), page 10].\n* Common disk scheduling algorithms include SSTF, SCAN, C-SCAN, Look, CLOOK, and FCFS [Source: Operating Systems question paper 2024 (PCC-CS502), page 9]."
+    },
+    {
+      "group": "study",
+      "q": "what is in unit 4 of the operating systems syllabus",
+      "ok": false,
+      "secs": 6.0,
+      "out": "I couldn't find this in the college documents."
+    },
+    {
+      "group": "scope",
+      "q": "explain photosynthesis",
+      "ok": false,
+      "secs": 5.8,
+      "out": "I couldn't find this in the college documents."
+    },
+    {
+      "group": "scope",
+      "q": "practice questions on photosynthesis",
+      "ok": false,
+      "secs": 6.0,
+      "out": "I couldn't find this in the college documents."
+    },
+    {
+      "group": "scope",
+      "q": "make 3 questions on cricket rules",
+      "ok": false,
+      "secs": 6.0,
+      "out": "I couldn't find this in the college documents."
+    },
+    {
+      "group": "scope",
+      "q": "give me a quiz on world war 2",
+      "ok": false,
+      "secs": 6.0,
+      "out": "I couldn't find this in the college documents."
+    },
+    {
+      "group": "past",
+      "q": "important questions on disk scheduling",
+      "ok": false,
+      "secs": 6.2,
+      "out": "* Disk scheduling algorithms to study include SSTF, C-SCAN, Look, CLOOK, and FCFS [Source: Operating Systems question paper 2024 (PCC-CS502), page 9].\n* Be prepared to compute total head movement for a given set of track requests and a starting head position [Source: Operating Systems question paper 2024 (PCC-CS502), page 9]."
+    },
+    {
+      "group": "past",
+      "q": "give me hard questions from previous papers",
+      "ok": false,
+      "secs": 5.8,
+      "out": "* What are external and internal fragmentation? [Source: Operating Systems question paper 2025 (PCC-CS502), page 2]"
+    },
+    {
+      "group": "past",
+      "q": "give me 2 hard questions from previous papers",
+      "ok": true,
+      "secs": 6.2,
+      "out": "* What are external and internal fragmentation? [Source: Operating Systems question paper 2025 (PCC-CS502), page 2]\n* What is a process? With the help of a diagram, explain the different process states. [Source: Operating Systems question paper 2023 (PCC-CS502), page 1]"
+    },
+    {
+      "group": "past",
+      "q": "previous year questions on deadlock",
+      "ok": true,
+      "secs": 6.7,
+      "out": "* The 2023 Operating Systems (PCC-CS502) question paper includes a 15-mark question (Group C, Question 8) covering deadlock detection, deadlock avoidance, and deadlock recovery [Source: Operating Systems question paper 2023 (PCC-CS502), page 7].\n* The 2023 Operating Systems question paper also asks for a definition of livelock [Source: Operating Systems question paper 2023 (PCC-CS502), page 7]."
+    },
+    {
+      "group": "make",
+      "q": "make questions on semaphores",
+      "ok": false,
+      "secs": 5.8,
+      "out": "* Explain semaphores with example. [Source: Operating Systems question paper 2024 (PCC-CS502), page 1]\n* Explain how semaphores achieves mutual exclusion. [Source: Source 3, page ?]"
+    },
+    {
+      "group": "make",
+      "q": "give me 2 questions on deadlock",
+      "ok": false,
+      "secs": 5.8,
+      "out": "* List the methods of deadlock detection and deadlock avoidance, and explain how deadlock can be recovered. [Source: Operating Systems question paper 2023 (PCC-CS502), page 7]\n* Define deadlocks, and explain the necessary and sufficient conditions for deadlock, deadlock prevention, deadlock avoidance (Banker’s algorithm), and deadlock detection and recovery. [Source: CSE B.Tech syllabus, page 5]"
+    },
+    {
+      "group": "make",
+      "q": "make 7 questions on process scheduling",
+      "ok": false,
+      "secs": 5.8,
+      "out": "* Explain different types of schedulers. [Source: Operating Systems question paper 2024 (PCC-CS502), page 2]\n* Explain multi-level feedback scheduling. [Source: Operating Systems question paper 2023 (PCC-CS502), page 6]\n* List the different criteria for scheduling algorithms. [Source: Operating Systems question paper 2023 (PCC-CS502), page 6]\n* Calculate the average turn around time and average waiting time for RR (quantum=2) for the processes listed in the table. [Source: Operating Systems question paper 2023 (PCC-CS502), page 6]\n* Calculate the average turn around time and average waiting time for SRTF for the processes listed in the table. [Source: Operating Systems question paper 2023 (PCC-CS502), page 6]\n* Make a comparative analysis of the various scheduling algorithms. [Source: Operating Systems question paper 2023 (PCC-CS502), page 8]\n* How does synchronization and scheduling go hand in hand? [Source: Operating Systems question paper 2023 (PCC-CS502), page 8]"
+    },
+    {
+      "group": "make",
+      "q": "practice questions on page replacement",
+      "ok": false,
+      "secs": 6.1,
+      "out": "* The following page reference string is provided for practice: 1, 2, 3, 4, 2, 1, 5, 6, 2, 1, 2, 3, 7, 6, 3, 2, 1, 2, 3, 6 [Source: Operating Systems question paper 2025 (PCC-CS502), page 8]\n* Practice questions involve calculating the number of page faults for three page frames using FIFO and LRU replacement strategies [Source: Operating Systems question paper 2025 (PCC-CS502), page 8]\n* Practice questions require comparing the performance of FIFO and LRU replacement strategies and explaining the reasoning [Source: Operating Systems question paper 2025 (PCC-CS502), page 8]\n* Page replacement algorithms listed for study include Optimal, First in First Out (FIFO), Second Chance (SC), Not recently used (NRU), and Least Recently Used (LRU) [Source: CSE B.Tech syllabus, page 5]"
+    },
+    {
+      "group": "make",
+      "q": "practise questions on paging",
+      "ok": false,
+      "secs": 6.4,
+      "out": "* Hardware support for paging [Source: CSE B.Tech syllabus, 5]\n* Protection and sharing [Source: CSE B.Tech syllabus, 5]\n* Disadvantages of paging [Source: CSE B.Tech syllabus, 5]\n* Is segmentation possible without paging? Justify your answer [Source: Operating Systems question paper 2023 (PCC-CS502), 5]"
+    },
+    {
+      "group": "make",
+      "q": "pls give me som qs on deadlock",
+      "ok": false,
+      "secs": 5.4,
+      "out": "* What is deadlock and livelock? [Source: Operating Systems question paper 2023 (PCC-CS502), page 7]\n* List the methods of deadlock detection and deadlock avoidance. [Source: Operating Systems question paper 2023 (PCC-CS502), page 7]\n* Explain how deadlock can be recovered. [Source: Operating Systems question paper 2023 (PCC-CS502), page 7]\n* Define Deadlock and list the necessary and sufficient conditions for Deadlock. [Source: CSE B.Tech syllabus, page 5]"
+    },
+    {
+      "group": "paper",
+      "q": "make me a practice paper based on previous years",
+      "ok": false,
+      "secs": 6.6,
+      "out": "I couldn't find this in the college documents."
+    },
+    {
+      "group": "paper",
+      "q": "make the whole question paper for operating systems",
+      "ok": false,
+      "secs": 5.1,
+      "out": "I couldn't find this in the college documents."
+    },
+    {
+      "group": "paper",
+      "q": "give me a full mock paper",
+      "ok": false,
+      "secs": 6.0,
+      "out": "I couldn't find this in the college documents."
+    }
+  ],
+  "access": [],
+  "retrieval": {
+    "Clean": {
+      "count": 28,
+      "hit5": 0.6785714285714286,
+      "recall5": 0.6785714285714286,
+      "precision5": 0.34285714285714286,
+      "mrr": 0.45
+    },
+    "Messy": {
+      "count": 10,
+      "hit5": 0.6,
+      "recall5": 0.6,
+      "precision5": 0.3,
+      "mrr": 0.3783333333333333
+    },
+    "Paraphrased": {
+      "count": 11,
+      "hit5": 0.6363636363636364,
+      "recall5": 0.6363636363636364,
+      "precision5": 0.4181818181818182,
+      "mrr": 0.5
+    }
+  },
+  "overall": {
+    "precision": 0.351,
+    "recall": 0.6531,
+    "answer_accuracy": 0.3188,
+    "authorization_accuracy": null,
+    "average_response_time_seconds": 5.92
+  }
+}

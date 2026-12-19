@@ -1,0 +1,119 @@
+1. Question: What actions are taken against ragging?
+   Statement: Suspension from attending classes [E1].
+   Cites [E1]: Anti Ragging 2025-2026 (page 1): https://stcet.b-cdn.net/wp-content/uploads/2026/02/Anti-Ragging-2025-2026.pdf
+   Correct document and page? (y/n): y
+   Passage supports the statement? (y/n): y
+
+2. Question: theory exam in even sem
+   Statement: Even Semester 2025-26: 29.06.26 to 15.07.26 [E1], [E3], [E4].
+   Cites [E4]: Even Semester 2025 – 26 (page 1): https://stcet.b-cdn.net/wp-content/uploads/2026/04/Academic-Calendar-Even-2026-Re.pdf
+   Correct document and page? (y/n): y
+   Passage supports the statement? (y/n): y
+
+3. Question: What leave are staff members entitled to?
+   Statement: Staff members at St. Thomas' College of Engineering & Technology are entitled to various types of leave as defined by the institution's service regulations [E1], [E2], [E3], [E4], [E5], [E6], [E7].
+   Cites [E4]: Service RegulationStaff conduct & service rules (page 30): https://stcet.b-cdn.net/wp-content/uploads/2026/03/SERVICE-REGULATION-2019.pdf
+   Correct document and page? (y/n): y
+   Passage supports the statement? (y/n): y
+
+4. Question: What actions are taken against ragging?
+   Statement: The Anti-Ragging Committee decides on the punishment depending on the facts and nature of the incident [E1].
+   Cites [E1]: Anti Ragging 2025-2026 (page 1): https://stcet.b-cdn.net/wp-content/uploads/2026/02/Anti-Ragging-2025-2026.pdf
+   Correct document and page? (y/n): y
+   Passage supports the statement? (y/n): y
+
+5. Question: Which programmes have NBA accreditation?
+   Statement: Electronics & Communication Engineering [E5], [E8]
+   Cites [E8]: Mandatory Disclosure (page 1): https://stcet.b-cdn.net/wp-content/uploads/2026/03/Mandatory-Disclosure-23-12-2025.pdf
+   Correct document and page? (y/n): n
+   Passage supports the statement? (y/n): n
+
+6. Question: What leave are staff members entitled to?
+   Statement: Study Leave: Up to 12 months in an entire career for acquiring a doctoral degree, subject to a service bond [E4].
+   Cites [E4]: Service RegulationStaff conduct & service rules (page 30): https://stcet.b-cdn.net/wp-content/uploads/2026/03/SERVICE-REGULATION-2019.pdf
+   Correct document and page? (y/n): y
+   Passage supports the statement? (y/n): y
+
+7. Question: What actions are taken against ragging?
+   Statement: Institutional authorities must intimate incidents of ragging and actions taken to the Council from time to time [E3], [E7].
+   Cites [E7]: Anti Ragging 2025-2026 (page 2): https://stcet.b-cdn.net/wp-content/uploads/2026/02/Anti-Ragging-2025-2026.pdf
+   Correct document and page? (y/n): y
+   Passage supports the statement? (y/n): y
+
+8. Question: What leave are staff members entitled to?
+   Statement: Staff members at St. Thomas' College of Engineering & Technology are entitled to various types of leave as defined by the institution's service regulations [E1], [E2], [E3], [E4], [E5], [E6], [E7].
+   Cites [E2]: NOT LISTED
+   Correct document and page? (y/n): n
+   Passage supports the statement? (y/n): n
+
+9. Question: What leave are staff members entitled to?
+   Statement: Maternity Leave: Admissible to female employees for up to 180 days, or up to 45 days for miscarriage/abortion, subject to specific conditions [E2].
+   Cites [E2]: NOT LISTED
+   Correct document and page? (y/n): n
+   Passage supports the statement? (y/n): n
+
+10. Question: What actions are taken against ragging?
+   Statement: Expulsion from the institution and consequent debarring from admission to any other institution [E1].
+   Cites [E1]: Anti Ragging 2025-2026 (page 1): https://stcet.b-cdn.net/wp-content/uploads/2026/02/Anti-Ragging-2025-2026.pdf
+   Correct document and page? (y/n): y
+   Passage supports the statement? (y/n): y
+
+11. Question: How is consultancy revenue shared?
+   Statement: Category I: Use of institution’s infrastructure and/or resources for the consultancy [E1], [E7].
+   Cites [E1]: Consultancy Policy (page 8): https://stcet.b-cdn.net/wp-content/uploads/2026/03/STCET-Consultancy-Policy_24-25.pdf
+   Correct document and page? (y/n): n
+   Passage supports the statement? (y/n): n
+
+12. Question: What actions are taken against ragging?
+   Statement: The actions taken against ragging involve filing a First Information Report (FIR) with local police for every incident and determining appropriate punishments based on the gravity of the offense [E1].
+   Cites [E1]: Anti Ragging 2025-2026 (page 1): https://stcet.b-cdn.net/wp-content/uploads/2026/02/Anti-Ragging-2025-2026.pdf
+   Correct document and page? (y/n): y
+   Passage supports the statement? (y/n): y
+
+13. Question: theory exam in even sem
+   Statement: Even Semester 2025-26: 29.06.26 to 15.07.26 [E1], [E3], [E4].
+   Cites [E1]: 2025 – 26 (page 1): https://stcet.b-cdn.net/wp-content/uploads/2026/04/Even-2025-26.pdf
+   Correct document and page? (y/n): y
+   Passage supports the statement? (y/n): y
+
+14. Question: What leave are staff members entitled to?
+   Statement: Staff members at St. Thomas' College of Engineering & Technology are entitled to various types of leave as defined by the institution's service regulations [E1], [E2], [E3], [E4], [E5], [E6], [E7].
+   Cites [E3]: Service RegulationStaff conduct & service rules (page 27): https://stcet.b-cdn.net/wp-content/uploads/2026/03/SERVICE-REGULATION-2019.pdf
+   Correct document and page? (y/n): y
+   Passage supports the statement? (y/n): y
+
+15. Question: thanks
+   Statement: The college expresses its sincere thanks to all stakeholders, including the administration, faculty members, support staff, alumni, guardians, employing organizations, and students, for their cooperation and hard work in achieving NBA accreditation [E2], [E3].
+   Cites [E3]: CSE_Vol-IV_Ed-IV (page 1): https://stcet.b-cdn.net/wp-content/uploads/2024/07/CSE_Vol-IV_Ed-IV.pdf
+   Correct document and page? (y/n): 
+   Passage supports the statement? (y/n):
+
+16. Question: Which programmes have NBA accreditation?
+   Statement: The programmes that have NBA accreditation are Information Technology, Electronics & Communication Engineering, and Electrical Engineering [E5], [E8].
+   Cites [E5]: Mandatory Disclosure (page 5): https://stcet.b-cdn.net/wp-content/uploads/2026/03/Mandatory-Disclosure-23-12-2025.pdf
+   Correct document and page? (y/n): 
+   Passage supports the statement? (y/n):
+
+17. Question: What actions are taken against ragging?
+   Statement: Institutional authorities must intimate incidents of ragging and actions taken to the Council from time to time [E3], [E7].
+   Cites [E3]: Anti Ragging 2025-2026 (page 3): https://stcet.b-cdn.net/wp-content/uploads/2026/02/Anti-Ragging-2025-2026.pdf
+   Correct document and page? (y/n): y
+   Passage supports the statement? (y/n): y
+
+18. Question: What leave are staff members entitled to?
+   Statement: Sabbatical Leave: Faculty members with a minimum of five years of teaching experience are entitled to six months of leave for industry interface or professional development, available twice in their career [E2], [E4].
+   Cites [E2]: NOT LISTED
+   Correct document and page? (y/n): n
+   Passage supports the statement? (y/n): n
+
+19. Question: Which programmes have NBA accreditation?
+   Statement: Electronics & Communication Engineering [E5], [E8]
+   Cites [E5]: Mandatory Disclosure (page 5): https://stcet.b-cdn.net/wp-content/uploads/2026/03/Mandatory-Disclosure-23-12-2025.pdf
+   Correct document and page? (y/n): y
+   Passage supports the statement? (y/n): y
+
+20. Question: thanks
+   Statement: The college expresses its sincere thanks to all stakeholders, including the administration, faculty members, support staff, alumni, guardians, employing organizations, and students, for their cooperation and hard work in achieving NBA accreditation [E2], [E3].
+   Cites [E2]: NOT LISTED
+   Correct document and page? (y/n): n
+   Passage supports the statement? (y/n): n

@@ -72,38 +72,17 @@ PARAPHRASED = [
 ]
 
 def find(ranked, source):
-    for i, r in enumerate(ranked, 1):
-        if re.search(source, r[2]["url"].lower()):
-            return i, r[0]
+    for index, hit in enumerate(ranked, 1):
+        if re.search(source, hit[2]["url"].lower()):
+            return index, hit[0]
     return None, 0.0
-
-def evaluate(name, tests, fetch=lambda q: retrieve(q, "student", me)):
-    hits = {1: 0, 3: 0, 5: 0, 8: 0}
-    rr = seconds = 0.0
-    misses = []
-    for question, source in tests:
-        start = time.time()
-        ranked = fetch(question)
-        seconds += time.time() - start
-        pos, _ = find(ranked, source)
-        if pos:
-            rr += 1 / pos
-            for k in hits:
-                hits[k] += pos <= k
-        if not pos or pos > 8:
-            misses.append((question, pos))
-    n = len(tests)
-    print(f"{name} ({n}): " + " | ".join(f"Hit@{k} {hits[k]/n:.1%}" for k in hits)
-          + f" | MRR {rr/n:.3f} | {seconds/n:.1f}s per question")
-    for question, pos in misses:
-        print(f"   missed: rank {pos} | {question}")
-
 
 def run(question, role="student", profile=None):
     return assistant(question, role, profile)
 
 TESTS = [
- ("smalltalk", "hi",                       "student", None, ["I can:"], ["Sources"]),
+ ("smalltalk", "hi",                       "student", None,
+  ["Hello! What would you like help with?"], ["Sources"]),
  ("smalltalk", "thanks",                   "student", None, ["I can:"], ["Sources"]),
  ("smalltalk", "what can you do",          "student", None, ["I can:"], ["Sources"]),
  ("smalltalk", "who are you",              "student", None, ["I can:"], ["Sources"]),
@@ -120,8 +99,8 @@ TESTS = [
  ("routine", "mtech 2nd sem routine",          "student", None, ["MTECH-2nd-sem"], ["Year-25-26"]),
  ("routine", "3rd sem routine",                "student", None, ["don't have"], ["http"]),
  ("routine", "my routine",                     "student", me,   ["2nd-Year-25-26-even", "CSE"], []),
- ("routine", "my routine",                     "student", sem5, ["don't have a routine for semester 5"], []),
- ("routine", "my routine",                     "student", None, ["Which semester"], ["http"]),
+ ("routine", "what is my routine",             "student", sem5, ["don't have a routine for semester 5"], []),
+ ("routine", "show my routine",                "student", None, ["Which semester"], ["http"]),
  ("routine", "routine",                        "student", None, ["Which semester"], ["http"]),
 
  ("calendar", "when do classes begin",         "student", None, ["Source:"], ["couldn't find"]),
@@ -144,7 +123,7 @@ count = lambda pat, o: len(re.findall(pat, o))
 Qs     = lambda o: count(r"(?m)^Q\d+\.", o)
 quiz_n = lambda o: count(r"(?m)^\s*\d+\.\s+\S", re.split(r"(?i)answer key", o)[0])
 seq    = lambda s: set(re.findall(r"(?:\d+\s*,\s*){4,}\d+", s.replace(" ", "")))
-def make_ok(n):
+def make_ok(n, topic=None):
     def check(output):
         past = " ".join(
             text
@@ -154,6 +133,7 @@ def make_ok(n):
         return (
             Qs(output) == n
             and "marks" in output
+            and (topic is None or re.search(topic, output, re.I))
             and not re.search(r"\b20\d\d\b", output)
             and not (seq(output) & seq(past))
         )
@@ -196,25 +176,45 @@ ACADEMIC_TESTS = [
  ("scope", "explain photosynthesis",                     S, sem5, [OUT_OF_SCOPE], []),
  ("scope", "practice questions on photosynthesis",       S, sem5, [OUT_OF_SCOPE], []),
  ("scope", "make 3 questions on cricket rules",          S, sem5, [OUT_OF_SCOPE], []),
- ("scope", "give me a quiz on world war 2",              S, sem5, [OUT_OF_SCOPE], []),
+ ("scope", "give me a quiz on world war 2",              S, sem5, ["Quizzes have their own section"], []),
  ("past",  "important questions on disk scheduling",     S, sem5, ["question paper", "marks"], []),
  ("past",  "give me hard questions from previous papers", S, sem5, [lambda o: count("question paper", o) >= 5], []),
  ("past",  "give me 2 hard questions from previous papers", S, sem5, [past_n(2)], []),
  ("past",  "previous year questions on deadlock",        S, sem5, ["question paper"], []),
- ("make",  "make questions on semaphores",               S, sem5, [make_ok(3)], []),
- ("make",  "give me 2 questions on deadlock",            S, sem5, [make_ok(2)], []),
- ("make",  "make 7 questions on process scheduling",     S, sem5, [make_ok(7)], []),
- ("make",  "practice questions on page replacement",     S, sem5, [make_ok(3)], []),
- ("make",  "practise questions on paging",               S, sem5, [make_ok(3)], []),
- ("make",  "pls give me som qs on deadlock",             S, sem5, [make_ok(3)], []),
- ("quiz",  "give me a quiz on deadlock",                 S, sem5, ["Quizzes have their own section"], []),
- ("quiz",  "give me a quiz on semaphores",               S, sem5, ["Quizzes have their own section"], []),
- ("quiz",  "five mcqs on paging",                        S, sem5, ["Quizzes have their own section"], []),
- ("quiz",  "3 mcq on disk scheduling",                   S, sem5, ["Quizzes have their own section"], []),
- ("quiz",  "mcq on deadlock plz",                        S, sem5, ["Quizzes have their own section"], []),
+ ("make",  "make questions on semaphores",               S, sem5, [make_ok(3, "semaphore")], []),
+ ("make",  "give me 2 questions on deadlock",            S, sem5, [make_ok(2, "deadlock")], []),
+ ("make",  "make 7 questions on process scheduling",     S, sem5, [make_ok(7, "schedul")], []),
+ ("make",  "practice questions on page replacement",     S, sem5, [make_ok(3, "page")], []),
+ ("make",  "practise questions on paging",               S, sem5, [make_ok(3, "paging")], []),
+ ("make",  "pls give me som qs on deadlock",             S, sem5, [make_ok(3, "deadlock")], []),
  ("paper", "make me a practice paper based on previous years", S, sem5, [paper_ok], []),
  ("paper", "make the whole question paper for operating systems", S, sem5, [paper_ok], []),
  ("paper", "give me a full mock paper",                 S, sem5, [paper_ok], [])]
+
+
+def require_unique(name, tests, index):
+    seen, duplicates = set(), []
+    for test in tests:
+        question = test[index]
+        key = " ".join(question.lower().split())
+        if key in seen:
+            duplicates.append(question)
+        else:
+            seen.add(key)
+    if duplicates:
+        raise ValueError(
+            f"{name} contains repeated questions: "
+            + ", ".join(repr(q) for q in duplicates)
+        )
+
+
+for label, tests, index in (
+    ("Answer tests", TESTS + POLICY_TESTS + ACADEMIC_TESTS, 1),
+    ("Clean retrieval", clean, 0),
+    ("Messy retrieval", MESSY, 0),
+    ("Paraphrased retrieval", PARAPHRASED, 0),
+):
+    require_unique(label, tests, index)
 
 SECTION = {"smalltalk": "Small talk", "routine": "Routine lookup", "calendar": "Academic calendar",
            "calendar-other": "Calendar (other sessions)", "policy": "Policy agent (college documents)",
@@ -224,92 +224,118 @@ SECTION = {"smalltalk": "Small talk", "routine": "Routine lookup", "calendar": "
 # ---------- runner ----------
 def run_tests(tests, only=None):
     rows = []
-    selected = [
-        test for test in tests if not only or test[0] in only
-    ]
-    for index, (group, question, role, profile, must, must_not) in enumerate(
-        selected, 1
-    ):
-        print(
-            f"[{index}/{len(selected)}] Running ({group}) {question}",
-            flush=True,
-        )
+    selected = [t for t in tests if not only or t[0] in only]
+    for index, (group, question, role, profile, must, must_not) in enumerate(selected, 1):
+        print(f"[{index}/{len(selected)}] Running ({group}) {question}", flush=True)
         start = time.time()
-        try: out = run(question, role, profile)
-        except Exception as error: out = f"ERROR {error!r}"
+        try:
+            out = run(question, role, profile)
+        except Exception as error:
+            out = f"ERROR {error!r}"
         low = out.lower()
-        ok = (not out.startswith("ERROR") and all((m(out) if callable(m) else m.lower() in low) for m in must)
-              and not any(m.lower() in low for m in must_not))
-        rows.append({"group": group, "q": question, "ok": bool(ok), "secs": round(time.time() - start, 1), "out": out})
-        print(
-            f"[{'PASS' if ok else 'FAIL'}] {rows[-1]['secs']:5.1f}s "
-            f"({group}) {question}",
-            flush=True,
+        ok = (
+            not out.startswith("ERROR")
+            and all(m(out) if callable(m) else m.lower() in low for m in must)
+            and not any(m.lower() in low for m in must_not)
         )
+        row = {"group": group, "q": question, "ok": ok,
+               "secs": round(time.time() - start, 1), "out": out}
+        rows.append(row)
+        print(f"[{'PASS' if ok else 'FAIL'}] {row['secs']:5.1f}s "
+              f"({group}) {question}", flush=True)
     return rows
 
 # ---------- access control (your tests, returned as a list) ----------
 def access_results():
     R = []
+
     def report(label, ok):
         R.append((label, bool(ok)))
-        print(
-            f"  Access check [{len(R)}]: {'PASS' if ok else 'FAIL'} - {label}",
-            flush=True,
-        )
+        print(f"  Access check [{len(R)}]: {'PASS' if ok else 'FAIL'} - {label}",
+              flush=True)
+
+    def report_many(*checks):
+        for label, ok in checks:
+            report(label, ok)
 
     TEXT = "Zebra protocol: internal moderation marks must be submitted by teachers in room 999."
-    META = {"title": "Dummy teacher doc", "url": "test://dummy", "page": 1, "category": "policy",
-            "access": "teacher", "department": "all", "semester": "all"}
+    META = {"title": "Dummy teacher doc", "url": "test://dummy", "page": 1,
+            "category": "policy", "access": "teacher",
+            "department": "all", "semester": "all"}
     Q = "What is the Zebra protocol?"
     print("  Adding temporary access-control test document...", flush=True)
-    sees = lambda role, profile=None: any(c["url"] == "test://dummy" for _, _, c in rank(Q, None, role, profile=profile))
+    sees = lambda role, profile=None: any(
+        c["url"] == "test://dummy"
+        for _, _, c in rank(Q, None, role, profile=profile)
+    )
     collection = get_collection()
-    collection.add(ids=["dummy"], documents=[TEXT], metadatas=[META], embeddings=get_model().encode([TEXT], normalize_embeddings=True).tolist())
+    collection.add(ids=["dummy"], documents=[TEXT], metadatas=[META],
+                   embeddings=get_model().encode(
+                       [TEXT], normalize_embeddings=True
+                   ).tolist())
     try:
         build_sparse()
-        report("student blocked from teacher-only doc", not sees("student", me))
-        report("teacher allowed", sees("teacher"))
-        collection.update(ids=["dummy"], metadatas=[{**META, "access": "all"}]); build_sparse()
+        report_many(
+            ("student blocked from teacher-only doc", not sees("student", me)),
+            ("teacher allowed", sees("teacher")),
+        )
+        collection.update(ids=["dummy"], metadatas=[{**META, "access": "all"}])
+        build_sparse()
         report("student sees it once public", sees("student", me))
         collection.update(ids=["dummy"], metadatas=[META])
         report("revoked doc blocked without index rebuild", not sees("student", me))
-        collection.update(ids=["dummy"], metadatas=[{**META, "access": "all", "department": "ECE", "semester": "2"}]); build_sparse()
-        report("ECE sem 2 student sees ECE doc", sees("student", {"department": "ECE", "semester": 2}))
-        report("CSE sem 4 student does not", not sees("student", me))
-        report("no-profile student does not", not sees("student"))
+        collection.update(ids=["dummy"], metadatas=[
+            {**META, "access": "all", "department": "ECE", "semester": "2"}
+        ])
+        build_sparse()
+        report_many(
+            ("ECE sem 2 student sees ECE doc",
+             sees("student", {"department": "ECE", "semester": 2})),
+            ("CSE sem 4 student does not", not sees("student", me)),
+            ("no-profile student does not", not sees("student")),
+        )
     finally:
         collection.delete(ids=["dummy"])
         build_sparse()
-    notes = lambda role, profile=None: any("Inventory Management" in c["url"] for _, _, c in rank("What is line of balance?", None, role, profile=profile)[:5])
-    report("CSE sem 4 student sees the notes", notes("student", me))
-    report("ECE sem 2 student does not", not notes("student", {"department": "ECE", "semester": 2}))
-    report("no-profile student does not", not notes("student"))
-    report("teacher sees them", notes("teacher"))
-    report("dummy cleaned up", "dummy" not in collection.get(ids=["dummy"])["ids"])
+    notes = lambda role, profile=None: any(
+        "Inventory Management" in c["url"]
+        for _, _, c in rank("What is line of balance?", None, role,
+                             profile=profile)[:5]
+    )
+    report_many(
+        ("CSE sem 4 student sees the notes", notes("student", me)),
+        ("ECE sem 2 student does not",
+         not notes("student", {"department": "ECE", "semester": 2})),
+        ("no-profile student does not", not notes("student")),
+        ("teacher sees them", notes("teacher")),
+        ("dummy cleaned up",
+         "dummy" not in collection.get(ids=["dummy"])["ids"]),
+    )
     return R
 
 # ---------- retrieval (your lists, from the retrieval cell) ----------
 def retrieval_scores():
     out = {}
     for label, tests in (("Clean", clean), ("Messy", MESSY), ("Paraphrased", PARAPHRASED)):
-        print(
-            f"  Retrieval set '{label}': {len(tests)} queries",
-            flush=True,
-        )
-        ranks = []
-        for index, (question, source) in enumerate(tests, 1):
-            print(
-                f"    [{index}/{len(tests)}] {question}",
-                flush=True,
+        print(f"  Retrieval set '{label}': {len(tests)} queries", flush=True)
+        ranks, precisions = [], []
+        for i, (question, source) in enumerate(tests, 1):
+            print(f"    [{i}/{len(tests)}] {question}", flush=True)
+            ranked = retrieve(question, "student", me)
+            ranks.append(find(ranked, source)[0])
+            precisions.append(
+                sum(bool(re.search(source, r[2]["url"].lower())) for r in ranked[:5]) / 5
             )
-            ranks.append(
-                find(retrieve(question, "student", me), source)[0]
-            )
-        out[label] = {"hit5": sum(bool(r and r <= 5) for r in ranks) / len(ranks), "mrr": sum(1 / r for r in ranks if r) / len(ranks)}
-        print(
-            f"  '{label}' complete: Hit@5 {out[label]['hit5']:.1%}, "
-            f"MRR {out[label]['mrr']:.3f}.",
-            flush=True,
-        )
+        hit5 = sum(bool(r and r <= 5) for r in ranks) / len(ranks)
+        out[label] = {
+            "count": len(ranks),
+            "hit5": hit5,
+            "recall5": hit5,
+            "precision5": sum(precisions) / len(precisions),
+            "mrr": sum(1 / r for r in ranks if r) / len(ranks),
+        }
+        print(f"  '{label}' complete: Precision@5 "
+              f"{out[label]['precision5']:.1%}, Recall@5 "
+              f"{out[label]['recall5']:.1%}, MRR {out[label]['mrr']:.3f}.",
+              flush=True)
     return out

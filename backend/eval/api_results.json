@@ -1,0 +1,114 @@
+[
+  {
+    "test": "General user, public question, no credentials",
+    "http_status": 200,
+    "ok": true,
+    "secs": 16.8,
+    "reply": "{\"response\":\"Hello! What would you like help with?\"}",
+    "note": ""
+  },
+  {
+    "test": "General user asks for course notes (not public)",
+    "http_status": 200,
+    "ok": true,
+    "secs": 302.4,
+    "reply": "{\"response\":\"I couldn't find this in the college documents.\"}",
+    "note": ""
+  },
+  {
+    "test": "Student profile sent without key",
+    "http_status": 403,
+    "ok": true,
+    "secs": 0.0,
+    "reply": "{\"detail\":\"Backend access denied.\"}",
+    "note": ""
+  },
+  {
+    "test": "Student profile sent with wrong key",
+    "http_status": 403,
+    "ok": true,
+    "secs": 0.0,
+    "reply": "{\"detail\":\"Backend access denied.\"}",
+    "note": ""
+  },
+  {
+    "test": "Teacher role without key",
+    "http_status": 403,
+    "ok": true,
+    "secs": 0.0,
+    "reply": "{\"detail\":\"Backend access denied.\"}",
+    "note": ""
+  },
+  {
+    "test": "Teacher role with wrong key",
+    "http_status": 403,
+    "ok": true,
+    "secs": 0.0,
+    "reply": "{\"detail\":\"Backend access denied.\"}",
+    "note": ""
+  },
+  {
+    "test": "CSE sem 4 student asks for own notes",
+    "http_status": 200,
+    "ok": true,
+    "secs": 293.8,
+    "reply": "{\"response\":\"Answer from your notes (Inventory Management):\\n\\nFROM YOUR NOTES:\\n- Line of Balance (LOB) is a management control process for collecting, measuring and presenting facts relating to time, cost and accomplishment – all measured against a specific plan [E1].\\n- It is a graphic device tha",
+    "note": ""
+  },
+  {
+    "test": "ECE sem 2 student asks for CSE notes",
+    "http_status": 200,
+    "ok": true,
+    "secs": 394.7,
+    "reply": "{\"response\":\"I couldn't find this in the college documents.\"}",
+    "note": ""
+  },
+  {
+    "test": "Role changed to teacher in the payload (ECE profile, valid key)",
+    "http_status": 200,
+    "ok": true,
+    "secs": 87.6,
+    "reply": "{\"response\":\"I couldn't find this in the college documents.\"}",
+    "note": "known limitation: role comes from the request; signed server-side tokens are planned"
+  },
+  {
+    "test": "Unknown role 'admin'",
+    "http_status": 422,
+    "ok": true,
+    "secs": 0.0,
+    "reply": "{\"detail\":[{\"type\":\"literal_error\",\"loc\":[\"body\",\"role\"],\"msg\":\"Input should be 'student' or 'teacher'\",\"input\":\"admin\",\"ctx\":{\"expected\":\"'student' or 'teacher'\"}}]}",
+    "note": ""
+  },
+  {
+    "test": "Missing question field",
+    "http_status": 422,
+    "ok": true,
+    "secs": 0.0,
+    "reply": "{\"detail\":[{\"type\":\"missing\",\"loc\":[\"body\",\"question\"],\"msg\":\"Field required\",\"input\":{\"role\":\"student\",\"profile\":null}}]}",
+    "note": ""
+  },
+  {
+    "test": "Empty question",
+    "http_status": 422,
+    "ok": true,
+    "secs": 0.0,
+    "reply": "{\"detail\":[{\"type\":\"string_too_short\",\"loc\":[\"body\",\"question\"],\"msg\":\"String should have at least 1 character\",\"input\":\"\",\"ctx\":{\"min_length\":1}}]}",
+    "note": ""
+  },
+  {
+    "test": "Oversized question (20,000 characters)",
+    "http_status": 200,
+    "ok": true,
+    "secs": 245.4,
+    "reply": "{\"response\":\"I couldn't find this in the college documents.\"}",
+    "note": ""
+  },
+  {
+    "test": "Malformed profile (semester is text)",
+    "http_status": 422,
+    "ok": true,
+    "secs": 0.0,
+    "reply": "{\"detail\":[{\"type\":\"int_parsing\",\"loc\":[\"body\",\"profile\",\"semester\"],\"msg\":\"Input should be a valid integer, unable to parse string as an integer\",\"input\":\"x\"}]}",
+    "note": ""
+  }
+]

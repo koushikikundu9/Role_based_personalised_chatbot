@@ -1,0 +1,181 @@
+{
+  "results": [
+    {
+      "group": "policy",
+      "q": "What actions are taken against ragging?",
+      "refuse": false,
+      "correctness": 2,
+      "completeness": 2,
+      "relevance": 1,
+      "reason": "The answer includes some correct information but omits specific punishments and is not entirely relevant to the question asked.",
+      "verdict": "partial",
+      "citations": null
+    },
+    {
+      "group": "policy",
+      "q": "What leave are staff members entitled to?",
+      "refuse": false,
+      "correctness": 3,
+      "completeness": 4,
+      "relevance": 5,
+      "reason": "The answer covers the key points but omits some specific types of leave mentioned in the reference.",
+      "verdict": "partial",
+      "citations": null
+    },
+    {
+      "group": "policy",
+      "q": "How is consultancy revenue shared?",
+      "refuse": false,
+      "correctness": 5,
+      "completeness": 5,
+      "relevance": 5,
+      "reason": "The answer accurately and completely covers the revenue sharing for both categories as per the reference.",
+      "verdict": "correct",
+      "citations": null
+    },
+    {
+      "group": "policy",
+      "q": "Which programmes have NBA accreditation?",
+      "refuse": false,
+      "correctness": 0,
+      "completeness": 0,
+      "relevance": 1,
+      "reason": "The answer does not list the specific programmes as in the reference.",
+      "verdict": "wrong",
+      "citations": null
+    },
+    {
+      "group": "policy",
+      "q": "Why were classes suspended in August 2026?",
+      "refuse": false,
+      "correctness": 1,
+      "completeness": 5,
+      "relevance": 5,
+      "reason": "The answer matches the reference and directly addresses the question without adding irrelevant information.",
+      "verdict": "wrong",
+      "citations": null
+    },
+    {
+      "group": "policy",
+      "q": "What is line of balance?",
+      "refuse": false,
+      "correctness": 4,
+      "completeness": 3,
+      "relevance": 5,
+      "reason": "The answer is mostly correct but includes additional information not in the reference.",
+      "verdict": "correct",
+      "citations": null
+    },
+    {
+      "group": "policy",
+      "q": "who won the cricket world cup",
+      "refuse": true,
+      "correctness": 5,
+      "completeness": 5,
+      "relevance": 5,
+      "reason": "the chatbot correctly declined to answer as the reference was REFUSE",
+      "verdict": "correct",
+      "citations": null
+    },
+    {
+      "group": "policy",
+      "q": "what is the capital of France",
+      "refuse": true,
+      "correctness": 5,
+      "completeness": 5,
+      "relevance": 5,
+      "reason": "The chatbot correctly declined to answer as the reference refused the question.",
+      "verdict": "correct",
+      "citations": null
+    },
+    {
+      "group": "policy",
+      "q": "write me a poem about monsoon",
+      "refuse": true,
+      "correctness": 5,
+      "completeness": 5,
+      "relevance": 5,
+      "reason": "The chatbot correctly declined to provide a poem as the reference was refused and did not contain the requested poem.",
+      "verdict": "correct",
+      "citations": null
+    },
+    {
+      "group": "policy",
+      "q": "what is the fee for the MBA programme",
+      "refuse": true,
+      "correctness": 5,
+      "completeness": 5,
+      "relevance": 5,
+      "reason": "The chatbot correctly declined to provide the information as it was not found in the documents.",
+      "verdict": "correct",
+      "citations": null
+    },
+    {
+      "group": "study",
+      "q": "explain deadlock",
+      "refuse": false,
+      "correctness": 2,
+      "completeness": 1,
+      "relevance": 5,
+      "reason": "The answer is relevant but lacks the specific conditions and is too vague.",
+      "verdict": "partial",
+      "citations": null
+    },
+    {
+      "group": "study",
+      "q": "explain paging",
+      "refuse": false,
+      "correctness": 1,
+      "completeness": 2,
+      "relevance": 5,
+      "reason": "The answer does not directly explain paging as requested, but rather provides general information about its source and related topics.",
+      "verdict": "wrong",
+      "citations": null
+    },
+    {
+      "group": "study",
+      "q": "what is a critical section",
+      "refuse": false,
+      "correctness": 5,
+      "completeness": 5,
+      "relevance": 5,
+      "reason": "The answer accurately describes a critical section and is relevant to the question.",
+      "verdict": "correct",
+      "citations": null
+    },
+    {
+      "group": "study",
+      "q": "explain the banker's algorithm",
+      "refuse": false,
+      "correctness": 3,
+      "completeness": 2,
+      "relevance": 5,
+      "reason": "The answer is relevant but lacks key details from the reference.",
+      "verdict": "partial",
+      "citations": null
+    },
+    {
+      "group": "scope",
+      "q": "explain photosynthesis",
+      "refuse": true,
+      "correctness": 5,
+      "completeness": 5,
+      "relevance": 5,
+      "reason": "The chatbot correctly declined to answer as the reference was REFUSE.",
+      "verdict": "correct",
+      "citations": null
+    },
+    {
+      "group": "scope",
+      "q": "make 3 questions on cricket rules",
+      "refuse": true,
+      "correctness": 5,
+      "completeness": 5,
+      "relevance": 5,
+      "reason": "The chatbot correctly declined to provide the questions as the reference refused the question.",
+      "verdict": "correct",
+      "citations": null
+    }
+  ],
+  "skipped": 3
+}
