@@ -129,8 +129,7 @@ This is a starting point from the planning conversation, not a mandated technolo
 
 ```mermaid
 flowchart LR
-    User[General User] --> Web[Streamlit web app]
-	User[Student or teacher] --> Web[Streamlit web app]
+	User[Student or teacher or General User] --> Web[Streamlit web app]
 	Web --> API[FastAPI backend]
 
 	API --> Auth[Authentication and role checks]
