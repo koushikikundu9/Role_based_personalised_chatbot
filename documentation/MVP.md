@@ -127,29 +127,40 @@ This is a starting point from the planning conversation, not a mandated technolo
 
 ### Architecture diagram
 
-```mermaid
-flowchart LR
-	User[Student or teacher or General User] --> Web[Streamlit web app]
-	Web --> API[FastAPI backend]
 
-	API --> Auth[Authentication and role checks]
-	Auth --> Profile[(User profiles)]
-	Auth --> Chat[Chat and study-tool orchestration]
-	Chat --> Filter[Permission and academic metadata filters]
-	Filter --> Vector[(Vector index)]
-	Vector -->|Authorized passages only| Chat
-	Chat --> Model[Embedding and language model provider]
-	Chat --> History[(User-scoped chat history)]
-	Chat --> Web
+``` mermaid
+flowchart TD
+    GU[General User - No Login] --> Web[Streamlit Web App]
+    ST[Student] --> Web
+    TE[Teacher] --> Web
+    AD[Admin] --> Web
 
-	Admin[Admin] -->|Upload document| Web
-	Web --> Ingest[Document ingestion]
-	Ingest --> Validate[File and metadata validation]
-	Validate --> Extract[Text extraction and chunking]
-	Extract --> Embed[Create embeddings]
-	Embed --> Vector
-	Validate --> Records[(Document records and access labels)]
-	Records --> Filter
+    Web --> PublicAPI[Public API Endpoints]
+    PublicAPI --> PublicFilter[Public Content Filter]
+    PublicFilter --> Vector[(Vector Index)]
+    Vector -->|Public passages only| PublicChat[Public Chat Processing]
+    PublicChat --> Model[Embedding and Language Model Provider]
+    PublicChat --> Web
+
+    Web --> ProtectedAPI[Protected API Endpoints]
+    ProtectedAPI --> Auth[Authentication and Role Checks]
+    Auth --> Profile[(User Profiles)]
+    Auth --> Chat[Chat and Study-Tool Orchestration]
+    Chat --> Permission[Permission and Academic Metadata Filters]
+    Permission --> Vector
+    Vector -->|Authorized passages only| Chat
+    Chat --> Model
+    Chat --> History[(User-Scoped Chat History)]
+    Chat --> Web
+
+    AD -->|Authenticated document upload| Ingest[Document Ingestion]
+    Ingest --> Validate[File and Metadata Validation]
+    Validate --> Extract[Text Extraction and Chunking]
+    Extract --> Embed[Create Embeddings]
+    Embed --> Vector
+    Validate --> Records[(Document Records and Access Labels)]
+    Records --> PublicFilter
+    Records --> Permission
 ```
 
 ### Logical request path
